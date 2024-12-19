@@ -9,6 +9,8 @@ The following tools are available for Consolonia
 # Consolonia.PreviewHost
 The PreviewHost is a tool which enables a live view of a consolonia axaml file, or a consolonia project. 
 
+![image](https://github.com/user-attachments/assets/7ea37747-9c84-4e86-8383-c005a0215f4c)
+
 ## Installation
 To install the tool, you can use the following command:
 ```
