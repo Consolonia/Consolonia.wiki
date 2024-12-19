@@ -18,7 +18,7 @@ Add the following code to the `Program.cs` file
 using System;
 using Consolonia;
 
-namespace MyConsoloniaApp
+namespace HelloWorld
 {
     class Program
     {
