@@ -71,6 +71,10 @@ Consolonia draws lines via unicode box drawing characters. The default LineBrush
 | **EdgeWide**  | 1/4 width border characters tight on border edge |
 | **Bold** | full size border characters tight on border edge |
 
+The single line and double line are magic because they can be overlaid on top of each and the appropriate box character to represent the intersection of the lines will be used. For example, a horizontal and vertical line crossing each other will be shown as a cross.
+
+![image](https://github.com/user-attachments/assets/6abe9c89-759e-4716-b9a1-bea840e0d836)
+
 ```xaml
 <Border BorderThickness="1">
     <Border.BorderBrush>
@@ -85,5 +89,5 @@ Consolonia implements the ability to draw bitmaps by mapping to quad pixel chara
 ```xaml
 <Image Source="avares://Consolonia/Assets/avalonia.png" />
 ```
-![bitmap](images/bitmap.png)
+[![bitmap](/images/bitmap.png)](https://raw.githubusercontent.com/wiki/jinek/Consolonia/images/bitmap.png)
 
