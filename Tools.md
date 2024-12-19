@@ -1,6 +1,6 @@
 The following tools are available for Consolonia
 
-# Consolonia templates
+# Consolonia dotnet CLI templates
 [TBD]
 
 # Consolonia Visual Studio Templates
