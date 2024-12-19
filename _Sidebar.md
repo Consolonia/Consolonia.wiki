@@ -1,0 +1,8 @@
+* [Home](/jinek/Consolonia/wiki)
+* [Architecture](/jinek/Consolonia/wiki/Architecture)
+* [Quick Start](/jinek/Consolonia/wiki/QuickStart)
+* [Application](/jinek/Consolonia/wiki/Application)
+* [Dialogs](/jinek/Consolonia/wiki/Dialogs)
+* [Unit Tests](/jinek/Consolonia/wiki/Unit-Testing)
+* [Packages](/jinek/Consolonia/wiki/Packages)
+* [Blazor](/jinek/Consolonia/wiki/Blazor)
