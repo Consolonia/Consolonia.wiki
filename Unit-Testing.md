@@ -1,6 +1,6 @@
 The `Consolonia.NUnit` package provides scaffolding for writing unit tests against your UI. It does this by giving you the ability to load the application into a dummy console, send keystrokes to it and then validate that the output matches your expectations.
 
-To do this you derive your test class from `UnitTestConsole` and then write unit tests using the KeyInput() and AssertHasText() methods.
+To do this you derive your test class from `UnitTestConsole` and then write unit tests using the `.KeyInput()` and `.AssertHasText()` methods.
 
 # UITest.KeyInput
 The KeyInput() method allows you to send one or more simulated key strokes to the application.
