@@ -1,6 +1,10 @@
 Console apps don't have the ability to use a system window for model dialogs, so Consolonia implements them as character based pop windows.
 
 # DialogWindow control
+The DialogWindow encapsulates all of the logic to create the popup window.
+
+![image](https://github.com/user-attachments/assets/8e1eaf05-1489-4706-82c9-c44ccaeedd7f)
+
 The base class for dialog windows is the `DialogWindow` class, so to define a dialog you create an element which derives from `DialogWindow`
 
 ```xaml
@@ -39,6 +43,8 @@ Close(result);
 The result passed to .Close() is returned to the caller of ShowDialogAsync method. The result will be of type ResultT.
 
 # MessageBox control
+![image](https://github.com/user-attachments/assets/af91aafc-2c7a-4e32-9738-522663643f4f)
+
 Consolonia implements a DialogWindow called MessageBox which makes it simple to show simple message boxes and get input from the user.
 
 ## Show a MessageBox
@@ -77,8 +83,6 @@ The result of the message box is of type MessageBoxResult and will be the result
 # IStorage Dialogs
 The Avalonia `IStorage` interface provides a way to interact with various storage mechanisms. In Consolonia it implements them using a DialogWindow providing character based way of letting the user interact with the file system.
 
-![text](images/storage.png)
-
 The Avalonia `IStorage` interface is defined on the application lifetime, which is available via `Application.Current.ApplicationLifetime`
 
 ```csharp
@@ -88,7 +92,9 @@ if (Application.Current.ApplicationLifetime is IClassicDesktopStyleApplicationLi
 ```
 
 ## .OpenFilePickerAsync()
-Showing the file open picker
+![image](https://github.com/user-attachments/assets/b36540ab-ebda-4e1f-9f00-b65f38d32a1f)
+
+The OpenFilePicker gives you the ability to ask the user to select one or more files.
 
 ```csharp
     if (storageProvider.CanOpen)
@@ -111,7 +117,9 @@ Showing the file open picker
 ```
 
 ## .OpenFolderPickerAsync()
-Showing the OpenFolderPicker
+![image](https://github.com/user-attachments/assets/6ec2c0d2-26ac-4afb-b9ca-f3c5c0858211)
+
+The OpenFolderPickerAsync() method gives you the ability to ask your user to select a folder.
 
 ```csharp
 if (storageProvider.CanOpen)
@@ -128,7 +136,9 @@ if (storageProvider.CanOpen)
 
 
 ## .SaveFilePickerAsync()
-To show the SaveFilePicker dialog
+![image](https://github.com/user-attachments/assets/6b18145a-19eb-4cd2-9735-9330134d6183)
+
+The .SaveFilePickerAsync() method gives you the ability ask the user to select the name and location to save a file.
 
 ```csharp
   if (storageProvider.CanSave)
