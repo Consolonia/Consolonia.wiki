@@ -1,4 +1,3 @@
-﻿# Overview
 Consolonia leverages the grid-based layout system of the console, where each character represents a pixel. By using various characters, you can draw lines, boxes, and shapes to create complex layouts and designs. 
 
 All Avalonia concepts are supported:
