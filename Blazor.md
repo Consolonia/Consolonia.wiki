@@ -1,5 +1,5 @@
 
-The `Consolonia.Blazor` package gives you the ability to use .razor and Blazor bindings to define your views.
+The `Consolonia.Blazor` package gives you the alternative capability of using Blazor bindings and .razor syntax to define your application views.
 * Use [⚡ Blazor](https://dotnet.microsoft.com/en-us/apps/aspnet/web-apps/blazor) syntax for [Avalonia](https://avaloniaui.net/) apps
 * 😎 Simpler syntax than XAML
 * 🪄 IntelliSense support
