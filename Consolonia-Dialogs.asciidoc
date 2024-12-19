@@ -77,8 +77,8 @@ The Avalonia `IStorage` interface provides a way to interact with various storag
 
 ![Storage](images/storage.png)
 
-## Getting access to the IStorage interface
-The storage interface is defined on the application lifetime, which is available via `Application.Current.ApplicationLifetime`
+## IStorage interface
+The Avalonia `IStorage` interface is defined on the application lifetime, which is available via `Application.Current.ApplicationLifetime`
 
 ```csharp
 if (Application.Current.ApplicationLifetime is IClassicDesktopStyleApplicationLifetime lifetime)
@@ -86,8 +86,8 @@ if (Application.Current.ApplicationLifetime is IClassicDesktopStyleApplicationLi
     IStorageProvider storageProvider = lifetime.MainWindow.StorageProvider;
 ```
 
-## IStorage.OpenFilePickerAsync
-Showing the 
+## .OpenFilePickerAsync()
+Showing the file open picker
 
 ```csharp
     if (storageProvider.CanOpen)
@@ -109,27 +109,20 @@ Showing the
         ...
 ```
 
-## IStorage.OpenFilePickerAsync
-Showing the 
+## IStorage.OpenFolderPickerAsync()
+Showing the OpenFolderPicker
 
 ```csharp
-    if (storageProvider.CanOpen)
-    {
-        var files = await storageProvider.OpenFilePickerAsync(new FilePickerOpenOptions
-        {
-            Title = title,
-            AllowMultiple = allowMultiple,
-            SuggestedStartLocation = new SystemStorageFolder(new DirectoryInfo(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments))),
-            FileTypeFilter = new List<FilePickerFileType>
-            {
-                new("All files") { Patterns = ["*"] },
-                new("Text") { Patterns = ["*.txt"] },
-                new("Comma Delimited Files") { Patterns = ["*.csv"] },
-                new("PDF") { Patterns = ["*.pdf"] }
-            }
-        });
-        // files is the selected files.
-        ...
+if (storageProvider.CanOpen)
+{
+   var folders = await storageProvider.OpenFolderPickerAsync(new FolderPickerOpenOptions
+                    {
+                        Title = title,
+                        SuggestedStartLocation = new SystemStorageFolder(
+                            new DirectoryInfo(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments))),
+                        AllowMultiple = allowMultiple
+                    });
+   ...
 ```
 
 > See (Avalonia Storage Options)[https://docs.avaloniaui.net/docs/concepts/services/storage-provider/storage-item] for more details on the options available.
