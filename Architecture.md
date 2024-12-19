@@ -55,7 +55,7 @@ You can draw borders around elements by using the Border element.
 </Border>
 ```
 
-> The default border will use a LineBrush to draw the border as a single line box char in the foreground color. See LineBrush for more details
+> The default border will use a SingleLine LineBrush to draw the border as a single line box char in the foreground color. See LineBrush for more details
 
 
 ## LineBrush
