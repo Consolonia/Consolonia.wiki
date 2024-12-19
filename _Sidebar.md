@@ -3,6 +3,7 @@
 * [Quick Start](/jinek/Consolonia/wiki/QuickStart)
 * [Application](/jinek/Consolonia/wiki/Application)
 * [Dialogs](/jinek/Consolonia/wiki/Dialogs)
+* [Controls](/jinek/Consolonia/wiki/Controls)
 * [Themes](/jinek/Consolonia/wiki/Themes)
 * [Unit Tests](/jinek/Consolonia/wiki/Unit-Testing)
 * [Packages](/jinek/Consolonia/wiki/Packages)
