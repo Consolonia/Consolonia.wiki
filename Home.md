@@ -101,10 +101,3 @@ Consolonia implements the ability to draw bitmaps by mapping to quad pixel chara
 ```
 ![bitmap](images/bitmap.png)
 
-# References 
-
-* [Home](Home.md)
-* [Quick Start](QuickStart.md)
-* [Application](Application.md)
-* [Dialogs](Dialogs.md)
-* [Blazor](Blazor.md)
