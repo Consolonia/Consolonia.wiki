@@ -1,7 +1,7 @@
 While Consolonia apps are just Avalonia apps, the application semantics need to snap to the characteristics of a console application.
 
 # Pixel = Character 
-The most import thing to know is that Consolonia **maps pixels to characters**. Each pixel is a single character. This means that when you are defining the layout of your application views you are doing it at the granularity of units of characters. 
+The most import thing to know is that Consolonia **maps pixels to characters**. Each pixel is a single character. This means that when you are defining the layout of your application views you are doing it at the granularity of a character. 
 
 # Layout
 Avalonia lays out controls using units expressed in pixels. Since on Consolonia pixels are 1:1 with characters, layout is expressed as character sized units.  For example, a 10x10 grid is 10 characters wide by 10 characters tall.  A padding of 1 is a single character wide padding, etc.
