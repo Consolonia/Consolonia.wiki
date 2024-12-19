@@ -52,6 +52,7 @@ var mb = new MessageBox
 };
 var result = await MessageBox.ShowDialogAsync("Hello World");
 ```
+### MessageBox DialogMode
 
 |DialogMode | Description |
 |-----------|-------------|
@@ -60,6 +61,7 @@ var result = await MessageBox.ShowDialogAsync("Hello World");
 | **YesNo** | Shows a Yes and No button |
 | **YesNoCancel**  | Shows a Yes, No and Cancel button |
 
+### MessageBoxResult
 The result of the message box is of type MessageBoxResult and will be the result of the button clicked.
 
 |DialogBoxResult | Description |
@@ -82,6 +84,35 @@ The storage interface is defined on the application lifetime, which is available
 if (Application.Current.ApplicationLifetime is IClassicDesktopStyleApplicationLifetime lifetime)
 {
     IStorageProvider storageProvider = lifetime.MainWindow.StorageProvider;
+```
+
+## IStorage.OpenFilePickerAsync
+Showing the 
+
+```csharp
+    if (storageProvider.CanOpen)
+    {
+        var files = await storageProvider.OpenFilePickerAsync(new FilePickerOpenOptions
+        {
+            Title = title,
+            AllowMultiple = allowMultiple,
+            SuggestedStartLocation = new SystemStorageFolder(new DirectoryInfo(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments))),
+            FileTypeFilter = new List<FilePickerFileType>
+            {
+                new("All files") { Patterns = ["*"] },
+                new("Text") { Patterns = ["*.txt"] },
+                new("Comma Delimited Files") { Patterns = ["*.csv"] },
+                new("PDF") { Patterns = ["*.pdf"] }
+            }
+        });
+        // files is the selected files.
+        ...
+```
+
+## IStorage.OpenFilePickerAsync
+Showing the 
+
+```csharp
     if (storageProvider.CanOpen)
     {
         var files = await storageProvider.OpenFilePickerAsync(new FilePickerOpenOptions
