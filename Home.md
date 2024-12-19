@@ -1,4 +1,4 @@
-Consolonia leverages the grid-based layout system of the console, where each character represents a pixel. By using various characters, you can draw lines, boxes, and shapes to create complex layouts and designs. 
+Consolonia is a port of [AvaloniaUI](https://avaloniaui.net/) for building console TUI's using XAML.
 
 ![image](https://github.com/user-attachments/assets/7815a821-c412-44d3-ae2b-a503bb221f19)
 
