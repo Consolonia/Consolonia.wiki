@@ -52,7 +52,9 @@ var mb = new MessageBox
 };
 var result = await MessageBox.ShowDialogAsync("Hello World");
 ```
+
 ### MessageBox DialogMode
+The dialog mode controls the buttons that are shown.
 
 |DialogMode | Description |
 |-----------|-------------|
@@ -75,7 +77,7 @@ The result of the message box is of type MessageBoxResult and will be the result
 # IStorage Dialogs
 The Avalonia `IStorage` interface provides a way to interact with various storage mechanisms. In Consolonia it implements them using a DialogWindow providing character based way of letting the user interact with the file system.
 
-![storage](images/storage.png)
+![text](images/storage.png)
 
 The Avalonia `IStorage` interface is defined on the application lifetime, which is available via `Application.Current.ApplicationLifetime`
 
