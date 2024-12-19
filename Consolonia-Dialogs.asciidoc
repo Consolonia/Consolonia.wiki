@@ -77,7 +77,6 @@ The Avalonia `IStorage` interface provides a way to interact with various storag
 
 ![Storage](images/storage.png)
 
-## IStorage interface
 The Avalonia `IStorage` interface is defined on the application lifetime, which is available via `Application.Current.ApplicationLifetime`
 
 ```csharp
