@@ -27,7 +27,7 @@ public static AppBuilder BuildAvaloniaApp()
 }
 ```
 
-## Define a view in .razor
+# Define a view in .razor
 
 ```razor
 @page "/"
