@@ -1,5 +1,4 @@
-﻿# Consolonia Application
-The ConosoloniaApplication is just like the normal Avalonia Application, but with some extra features.
+The `ConosoloniaApplication` is just like the normal Avalonia Application, but with some extra features.
 
 The main task for an application is to
 * Define the initial window 
