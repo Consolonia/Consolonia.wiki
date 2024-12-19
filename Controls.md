@@ -2,52 +2,52 @@ Current list of controls and support status
 
 | Control Name              | Status | Notes        |
 | ------------------------- | ------ | ------------ |
-| AutoCompleteBox           | ?      |              |
-| Border                    | ✓      |              |
-| Button                    | ✓      |              |
-| ToggleButton              | ?      |              |
-| RepeatButton              | ?      |              |
-| HyperlinkButton           | ?      |              |
-| DropDownButton            | ?      |              |
-| SplitButton               | ?      |              |
-| ToggleSplitButton         | ?      |              |
-| ButtonSpinner             | ?      |              |
-| Calendar                  | ✓      |              |
-| Canvas                    | ✓      |              |
-| Carousel                  | ?      |              |
-| Checkbox                  | ✓      |              |
-| Clipboard                 | ✓      | Only windows |
-| ColorPicker               | ✘      |              |
-| ComboBox                  | ✓      |              |
-| ContextFlyout             | ?      |              |
-| ContextMenu               | ?      |              |
-| DataGrid                  | ✓      |              |
-| DataValidation            | ✓      |              |
-| Date/TimePicker           | ✓      |              |
-| Istorage Dialogs          | ✓      |              |
-| DragAndDrop               | ?      |              |
-| Expander                  | ✘      |              |
-| Flyouts                   | ✓      |              |
-| Focus                     | ✓      |              |
-| Image                     | ✓      |              |
-| Label                     | ✓      |              |
-| ListBox                   | ✓      |              |
-| Menu                      | ✓      |              |
-| ✘tification               | ✘      |              |
-| NumericUpDown             | ?      |              |
-| ProgressBar               | ✓      |              |
-| RadioButton               | ✓      |              |
-| RelativePanel             | ✓      |              |
-| ScrollViewer              | ✓      |              |
-| Slider                    | ?      |              |
-| TabControl                | ✓      |              |
-| TabStrip                  | ?      |              |
-| TextBox                   | ✓      |              |
-| TextBlock                 | ✓      |              |
-| Themes                    | ✓      |              |
-| ToggleSwitch              | ✘      |              |
-| ToolTip                   | ✓      | Template needs layout fixed |
-| TransistionContentControl | ?      |              |
-| TreeView                  | ?      |              |
-| ViewBox                   | ✓      |              |
-| HeaderedContentControl    | ✘      |              |
+| AutoCompleteBox           | ❔      |              |
+| Border                    | ✅      |              |
+| Button                    | ✅       |              |
+| ToggleButton              | ❔      |              |
+| RepeatButton              | ❔      |              |
+| HyperlinkButton           | ❔      |              |
+| DropDownButton            | ❔      |              |
+| SplitButton               | ❔      |              |
+| ToggleSplitButton         | ❔      |              |
+| ButtonSpinner             | ❔      |              |
+| Calendar                  | ✅       |              |
+| Canvas                    | ✅       |              |
+| Carousel                  | ❔      |              |
+| Checkbox                  | ✅       |              |
+| Clipboard                 | ✅       | Only windows |
+| ColorPicker               | ❌      |              |
+| ComboBox                  | ✅       |              |
+| ContextFlyout             | ❔      |              |
+| ContextMenu               | ❔      |              |
+| DataGrid                  | ✅       |              |
+| DataValidation            | ✅       |              |
+| Date/TimePicker           | ✅       |              |
+| Istorage Dialogs          | ✅       |              |
+| DragAndDrop               | ❔      |              |
+| Expander                  | ❌      |              |
+| Flyouts                   | ✅       |              |
+| Focus                     | ✅       |              |
+| Image                     | ✅       |              |
+| Label                     | ✅       |              |
+| ListBox                   | ✅       |              |
+| Menu                      | ✅       |              |
+| Notification              | ❌      |              |
+| NumericUpDown             | ❔      |              |
+| ProgressBar               | ✅       |              |
+| RadioButton               | ✅       |              |
+| RelativePanel             | ✅       |              |
+| ScrollViewer              | ✅       |              |
+| Slider                    | ❔      |              |
+| TabControl                | ✅       |              |
+| TabStrip                  | ❔      |              |
+| TextBox                   | ✅       |              |
+| TextBlock                 | ✅       |              |
+| Themes                    | ✅       |              |
+| ToggleSwitch              | ❌      |              |
+| ToolTip                   | ✅       | Sort of works, template needs layout fixed |
+| TransistionContentControl | ❔      |              |
+| TreeView                  | ❔      |              |
+| ViewBox                   | ✅       |              |
+| HeaderedContentControl    | ❌      |              |
