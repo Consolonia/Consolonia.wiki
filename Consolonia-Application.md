@@ -4,7 +4,7 @@ The main tasks for the application is to
 * Define the initial startup window 
 * Defining the application resources (like styles, themes, etc.)
 
-## Defining the startup window
+# Defining the startup window
 The startup window of the application must be a component which derives from `Window` class. 
 
 You can define the startup window like in an avalonia application
@@ -34,7 +34,7 @@ public class MyApplication : ConsoloniaApplication<MyMainWindow>
 ```
 
 
-## Define application resources 
+# Define application resources 
 The application class defines a global `Resources` and `Styles` properties which allows you to set global resources for your application. 
 It is very common to define the theme in the Application. 
 
