@@ -1,7 +1,7 @@
-Console apps don't have model dialogs, so Consolonia implements them as a custom control.
+Console apps don't have the ability to use a system window for model dialogs, so Consolonia implements them as character based pop windows.
 
 # DialogWindow control
-To define a dialog you create an element which derives from `DialogWindow`
+The base class for dialog windows is the `DialogWindow` class, so to define a dialog you create an element which derives from `DialogWindow`
 
 ```xaml
 <controls:DialogWindow xmlns="https://github.com/avaloniaui"
@@ -21,8 +21,8 @@ To define a dialog you create an element which derives from `DialogWindow`
 </controls:DialogWindow>
 ```
 
-
 ## Show a Dialog
+
 To show a dialog you create an instance of the dialog and call the `.ShowDialogAsync()` method on it.
 ```csharp
 var dialog = new SomeDialogWindow();
@@ -30,16 +30,16 @@ var result = async dialog.ShowDialogAsync<MyResult>();
 ```
 
 ## Close a Dialog
-To close a dialog you call the Close method, optionally passing a result.
+To close the dialog you write a click handler which calls the Close method, optionally passing a result back to the caller.
 ```csharp
 Close(result);
 ```
 
 ## Dialog Result
-The result of the dialog is returned from the ShowDialogAsync method. The result will be of type ResultT and will be the result of the object returned when the .Close() method is called.
+The result passed to .Close() is returned to the caller of ShowDialogAsync method. The result will be of type ResultT.
 
 # MessageBox control
-Consolonia implements a DialogWindow called MessageBox class which makes it simple to show simple message boxes and get input from the user.
+Consolonia implements a DialogWindow called MessageBox which makes it simple to show simple message boxes and get input from the user.
 
 ## Show a MessageBox
 To show a message box you instantiate a MessageBox object and call the ShowDialogAsync method. The kind of buttons shown will depend on the mode that is passed in.
