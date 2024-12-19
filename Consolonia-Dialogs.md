@@ -1,8 +1,7 @@
-﻿# Dialogs
 Console apps don't have model dialogs, so Consolonia implements them as a custom control.
 
-## Define a Dialog
-To define a dialog you create a element which derives from **DialogWindow**
+# Defining a Dialog Window
+To define a dialog you create a element which derives from `DialogWindow`
 
 ```xaml
 <controls:DialogWindow xmlns="https://github.com/avaloniaui"
@@ -104,10 +103,3 @@ if (Application.Current.ApplicationLifetime is IClassicDesktopStyleApplicationLi
 
 > See (Avalonia Storage Options)[https://docs.avaloniaui.net/docs/concepts/services/storage-provider/storage-item] for more details on the options available.
 
-# References 
-
-* [Home](Home.md)
-* [Quick Start](QuickStart.md)
-* [Application](Application.md)
-* [Dialogs](Dialogs.md)
-* [Blazor](Blazor.md)
