@@ -1,4 +1,3 @@
-﻿# Quick Start
 This is a quick start tutorial for creating a Consolonia application.
 
 # 1. Create a new project
@@ -89,10 +88,3 @@ Run the application by executing the following command:
 dotnet run
 ```
 
-# References 
-
-* [Home](Home.md)
-* [Quick Start](QuickStart.md)
-* [Application](Application.md)
-* [Dialogs](Dialogs.md)
-* [Blazor](Blazor.md)
