@@ -124,7 +124,6 @@ if (storageProvider.CanOpen)
    ...
 ```
 
-> See (Avalonia Storage Options)[https://docs.avaloniaui.net/docs/concepts/services/storage-provider/storage-item] for more details on the options available.
 
 ## .SaveFilePickerAsync()
 To show the SaveFilePicker dialog
