@@ -1,0 +1,1 @@
+![](https://github.com/jinek/Consolonia/blob/main/Icon.png?raw=true)
