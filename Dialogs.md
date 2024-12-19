@@ -53,7 +53,7 @@ var mb = new MessageBox
 var result = await MessageBox.ShowDialogAsync("Hello World");
 ```
 
-### MessageBox DialogMode
+## MessageBox DialogMode
 The dialog mode controls the buttons that are shown.
 
 |DialogMode | Description |
@@ -63,7 +63,7 @@ The dialog mode controls the buttons that are shown.
 | **YesNo** | Shows a Yes and No button |
 | **YesNoCancel**  | Shows a Yes, No and Cancel button |
 
-### MessageBoxResult
+## MessageBoxResult
 The result of the message box is of type MessageBoxResult and will be the result of the button clicked.
 
 |DialogBoxResult | Description |
