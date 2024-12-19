@@ -53,5 +53,5 @@ Current list of controls and support status
 | HeaderedContentControl    | ❌      |              |
 
 ✅ = Works
-❌ = Not Implemented
+❌ = Not Implemented/needs template
 ❔= Not certain
