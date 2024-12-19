@@ -83,7 +83,12 @@ The result of the message box is of type MessageBoxResult and will be the result
 # IStorage Dialogs
 The Avalonia `IStorage` interface provides a way to interact with various storage mechanisms. In Consolonia it implements them using a DialogWindow providing character based way of letting the user interact with the file system.
 
-The Avalonia `IStorage` interface is defined on the application lifetime, which is available via `Application.Current.ApplicationLifetime`
+The Avalonia `IStorage` interface is accessible on any `Window` component.
+```csharp
+   // via Window
+    IStorageProvider storageProvider = this.StorageProvider;
+```
+If you are a child control you can access the root window via the application lifetime global `Application.Current.ApplicationLifetime`.
 
 ```csharp
 if (Application.Current.ApplicationLifetime is IClassicDesktopStyleApplicationLifetime lifetime)
