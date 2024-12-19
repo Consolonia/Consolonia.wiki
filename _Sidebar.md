@@ -5,4 +5,5 @@
 * [Dialogs](/jinek/Consolonia/wiki/Dialogs)
 * [Unit Tests](/jinek/Consolonia/wiki/Unit-Testing)
 * [Packages](/jinek/Consolonia/wiki/Packages)
+* [Tools](/jinek/Consolonia/wiki/Tools)
 * [Blazor](/jinek/Consolonia/wiki/Blazor)
