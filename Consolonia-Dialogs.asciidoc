@@ -109,7 +109,7 @@ Showing the file open picker
         ...
 ```
 
-## IStorage.OpenFolderPickerAsync()
+## .OpenFolderPickerAsync()
 Showing the OpenFolderPicker
 
 ```csharp
@@ -126,4 +126,27 @@ if (storageProvider.CanOpen)
 ```
 
 > See (Avalonia Storage Options)[https://docs.avaloniaui.net/docs/concepts/services/storage-provider/storage-item] for more details on the options available.
+
+## .SaveFilePickerAsync()
+To show the SaveFilePicker dialog
+
+```csharp
+  if (storageProvider.CanSave)
+  {
+      IStorageFile file = await storageProvider.SaveFilePickerAsync(new FilePickerSaveOptions
+      {
+          Title = "Save File",
+          SuggestedStartLocation =
+              new SystemStorageFolder(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments)),
+          DefaultExtension = "txt",
+          SuggestedFileName = "NewFile.txt",
+          FileTypeChoices = new List<FilePickerFileType>
+          {
+              new("Text") { Patterns = ["*.txt"] },
+              new("Comma Delimited Files") { Patterns = ["*.csv"] },
+              new("PDF") { Patterns = ["*.pdf"] }
+          }
+      });
+```
+
 
