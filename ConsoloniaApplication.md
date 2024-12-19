@@ -1,12 +1,13 @@
-The `ConosoloniaApplication` is just like the normal Avalonia Application, but with some extra features.
+The `ConosoloniaApplication` is just like the normal Avalonia Application, but instead of deriving from `Application` you derive from `ConsoloniaApplication`.
 
-The main task for an application is to
-* Define the initial window 
+The main tasks for the application is to
+* Define the initial startup window 
 * Defining the application resources (like styles, themes, etc.)
 
-## Creating the initial window 
-The MainWindow is the main window of the application which derives from `Window` class. 
-You can do it like a traditional avalonia app:
+## Defining the startup window
+The startup window of the application must be a component which derives from `Window` class. 
+
+You can define the startup window like in an avalonia application
 ```csharp
 public class App : ConsoloniaApplication
 {
@@ -20,7 +21,7 @@ public class App : ConsoloniaApplication
     }
 }
 ```
-or you can use the ConsoloniaApplication<T> class to make it easier:
+or you can use the ConsoloniaApplication<TWindow> class to make it easier:
 
 ```csharp
 public class MyApplication : ConsoloniaApplication<MyMainWindow>
@@ -34,7 +35,7 @@ public class MyApplication : ConsoloniaApplication<MyMainWindow>
 
 
 ## Define application resources 
-The application has a global ResourceDictionary and Styles collection which allows you to set global resources for your application. 
+The application class defines a global `Resources` and `Styles` properties which allows you to set global resources for your application. 
 It is very common to define the theme in the Application. 
 
 ```csharp
@@ -47,10 +48,3 @@ class MyApp : ConsoloniaApplication<MyMainWindow>
 }
 ```
 
-# References 
-
-* [Home](Home.md)
-* [Quick Start](QuickStart.md)
-* [Application](Application.md)
-* [Dialogs](Dialogs.md)
-* [Blazor](Blazor.md)
