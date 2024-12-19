@@ -1,3 +1,5 @@
+![](https://github.com/user-attachments/assets/594b33e1-59b9-40bf-9d16-41e6d5ebcb9e)
+
 Consolonia is a port of [AvaloniaUI](https://avaloniaui.net/) for building console TUI's using XAML.
 
 ![image](https://github.com/user-attachments/assets/7815a821-c412-44d3-ae2b-a503bb221f19)
