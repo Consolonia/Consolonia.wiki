@@ -89,5 +89,5 @@ Consolonia implements the ability to draw bitmaps by mapping to quad pixel chara
 ```xaml
 <Image Source="avares://Consolonia/Assets/avalonia.png" />
 ```
-[![bitmap](/images/bitmap.png)](https://raw.githubusercontent.com/wiki/jinek/Consolonia/images/bitmap.png)
+![](https://raw.githubusercontent.com/wiki/jinek/Consolonia/images/bitmap.png)
 
