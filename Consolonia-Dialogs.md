@@ -38,7 +38,7 @@ Close(new MyResult());
 ## Dialog Result
 The result of the dialog is returned from the ShowDialogAsync method. The result will be of type ResultT and will be the result of the object returned when the .Close() method is called.
 
-# MessageBox
+# MessageBox Dialogs
 Consolonia implements a DialogWindow called MessageBox class which makes it simple to show simple message boxes and get input from the user.
 
 ## Show a MessageBox
@@ -70,7 +70,7 @@ The result of the message box is of type MessageBoxResult and will be the result
 | **No**  | No button was clicked |
 
 
-# IStorage in Consolonia
+# IStorage Dialogs
 The Avalonia `IStorage` interface provides a way to interact with various storage mechanisms. In Consolonia it implements them using a DialogWindow providing character based way of letting the user interact with the file system.
 
 ![Storage](images/storage.png)
