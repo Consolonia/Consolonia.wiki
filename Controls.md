@@ -39,7 +39,7 @@ Current list of controls and support status
 | RadioButton               | ✅       |              |
 | RelativePanel             | ✅       |              |
 | ScrollViewer              | ✅       |              |
-| Slider                    | ❔      |              |
+| Slider                    | ❌      |              |
 | TabControl                | ✅       |              |
 | TabStrip                  | ❔      |              |
 | TextBox                   | ✅       |              |
@@ -48,6 +48,10 @@ Current list of controls and support status
 | ToggleSwitch              | ❌      |              |
 | ToolTip                   | ✅       | Sort of works, template needs layout fixed |
 | TransistionContentControl | ❔      |              |
-| TreeView                  | ❔      |              |
+| TreeView                  | ❌      |              |
 | ViewBox                   | ✅       |              |
 | HeaderedContentControl    | ❌      |              |
+
+✅ = Works
+❌ = Not Implemented
+❔= Not certain
