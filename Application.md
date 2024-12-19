@@ -9,7 +9,7 @@ The startup window of the application must be a component which derives from `Wi
 
 You can define the startup window like in an avalonia application
 ```csharp
-public class App : ConsoloniaApplication
+public class MyApplication : ConsoloniaApplication
 {
     public override void OnFrameworkInitializationCompleted()
     {
