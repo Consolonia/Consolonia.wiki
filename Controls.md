@@ -46,7 +46,7 @@ Current list of controls and support status
 | TextBlock                 | ✓      |              |
 | Themes                    | ✓      |              |
 | ToggleSwitch              | ✘      |              |
-| ToolTip                   | ?      |              |
+| ToolTip                   | ✓      | Template needs layout fixed |
 | TransistionContentControl | ?      |              |
 | TreeView                  | ?      |              |
 | ViewBox                   | ✓      |              |
