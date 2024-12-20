@@ -40,6 +40,7 @@ Current list of controls and support status
 | ProgressBar               | ✅       |              |
 | RadioButton               | ✅       |              |
 | RelativePanel             | ✅       |              |
+| SelectableTextBlock       | ✅       |              |
 | ScrollViewer              | ✅       |              |
 | Slider                    | ❌      |              |
 | TabControl                | ✅       |              |
