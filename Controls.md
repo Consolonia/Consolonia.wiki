@@ -5,7 +5,7 @@ Current list of controls and support status
 | AutoCompleteBox           | ❔      |              |
 | Border                    | ✅      |              |
 | Button                    | ✅       |              |
-| ToggleButton              | ❔      |              |
+| ToggleButton              | ✅      |              |
 | RepeatButton              | ❔      |              |
 | HyperlinkButton           | ❔      |              |
 | DropDownButton            | ❔      |              |
