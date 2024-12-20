@@ -6,7 +6,7 @@ Current list of controls and support status
 | Border                    | ✅      |              |
 | Button                    | ✅       |              |
 | ToggleButton              | ✅      |              |
-| RepeatButton              | ❔      |              |
+| RepeatButton              | ✅      |              |
 | HyperlinkButton           | ❔      |              |
 | DropDownButton            | ❔      |              |
 | SplitButton               | ❔      |              |
