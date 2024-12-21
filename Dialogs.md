@@ -1,4 +1,4 @@
-Console apps don't have the ability to use a system window for model dialogs, so Consolonia implements them as character based pop windows.
+Console apps don't have the ability to use a system window for model dialogs, so Consolonia implements them as character based pop-up windows.
 
 # DialogWindow control
 The DialogWindow encapsulates all of the logic to create the popup window.
