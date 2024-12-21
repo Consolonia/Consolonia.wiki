@@ -5,5 +5,5 @@ Currently there are 5 variations of themes
   * **Dark** - dark themed variation
   * **Light** - light themed variation
   * **Black** - monochrome variation
-* **MaterialTheme** - a theme inspired by Material design
-* **FluentTheme** - a theme inpsired by Fluent Design.
+* **MaterialTheme** - currently just material like color theme applied to TurboVision 
+* **FluentTheme** - currently just a Fluent Design like color theme applied to TurboVision.
