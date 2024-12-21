@@ -55,11 +55,11 @@ You can draw borders around elements by using the Border element.
 </Border>
 ```
 
-> The default border will use a SingleLine LineBrush to draw the border as a single line box char in the foreground color. See LineBrush for more details
+> NOTE: The default border will use a SingleLine LineBrush to draw the border as a single line box char in the foreground color. See LineBrush for more details
 
 
 ## LineBrush
-Consolonia draws lines via unicode box drawing characters. The default LineBrush uses single wide, but you can control the way it draws the lines by by defining LineBrush.  The LineBrush allows you to control the characters that are used to draw the line/border. 
+Consolonia draws lines via unicode box drawing characters. The default LineBrush uses single-line line style, but you can control the way it draws the lines by defining LineBrush explicitely.  
 
 ![linestyles](images/linestyles.png)
 
@@ -71,7 +71,7 @@ Consolonia draws lines via unicode box drawing characters. The default LineBrush
 | **EdgeWide**  | 1/4 width border characters tight on border edge |
 | **Bold** | full size border characters tight on border edge |
 
-The single line and double line are magic because they can be overlaid on top of each and the appropriate box character to represent the intersection of the lines will be used. For example, a horizontal and vertical line crossing each other will be shown as a cross.
+The single line and double line (and technically the Bold too) are magic because they can be overlaid on top of each and the appropriate box character to represent the intersection of the lines will be used. For example, a horizontal and vertical line crossing each other will be shown as a cross.
 
 ![image](https://github.com/user-attachments/assets/6abe9c89-759e-4716-b9a1-bea840e0d836)
 
