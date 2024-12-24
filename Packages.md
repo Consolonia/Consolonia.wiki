@@ -1,4 +1,4 @@
-These are the nuget packages which make Consolonia.
+These are the nuget packages which make the Consolonia universe.
 
 * `Consolonia` - This is a meta-package which contains everything you need to create a console application using Consolonia.
 * `Consolonia.Core` - This package is the core functionality of Consolonia.
