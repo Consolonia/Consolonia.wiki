@@ -3,10 +3,12 @@ The following tools are available for Consolonia
 # Consolonia dotnet new templates
 The dotnet new templates for consolonia make it so that you can create a consolonia project easily.
 
-To install the templates
+To install the templates:
+
 ```dotnet new install Consolonia.Templates```
 
-To create a project in a folder
+To create a project in a folder:
+
 ```dotnet new consolonia.app```
 
 
