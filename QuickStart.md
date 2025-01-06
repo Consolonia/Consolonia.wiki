@@ -38,7 +38,7 @@ namespace HelloWorld
 
         public static AppBuilder BuildAvaloniaApp()
         {
-            return AppBuilder.Configure<MyApp>()
+            return AppBuilder.Configure<ConsoloniaApplication<MainWindow>>()
                 .UseConsolonia()
                 .UseAutoDetectedConsole()
                 .LogToException();
@@ -75,22 +75,7 @@ namespace HelloWorld
 }
 ```
 
-# 6. Create a new App.cs file
-Create a new file called `MyApp.cs` in the project directory with the following content:
-```csharp
-using Avalonia;
-using Avalonia.Controls.ApplicationLifetimes;
-using Avalonia.Markup.Xaml;
-
-namespace HelloWorld
-{
-    public class MyApp : ConsoloniaApplication<MainWindow>
-    {
-    }
-}
-```
-
-# 7. Run the application
+# 6. Run the application
 Run the application by executing the following command:
 ```bash
 dotnet run
