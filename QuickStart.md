@@ -38,6 +38,7 @@ namespace HelloWorld
 
         public static AppBuilder BuildAvaloniaApp()
         {
+            // NOTE: replace ConsoloniaApplication<MainWindow> with your own custom app if you want to define an App.axaml
             return AppBuilder.Configure<ConsoloniaApplication<MainWindow>>()
                 .UseConsolonia()
                 .UseAutoDetectedConsole()
