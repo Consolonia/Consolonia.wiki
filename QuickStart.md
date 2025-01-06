@@ -1,4 +1,12 @@
-This is a quick start tutorial for creating a Consolonia application.
+
+The quickest way to get started is to install the dotnet template and create a project.
+```
+dotnet new install Consolonia.Templates
+dotnet new consolonia.app
+dotnet run
+```
+
+But you can also follow this quick start tutorial to creating a Consolonia application by hand.
 
 # 1. Create a new project
 Create a new console based application by running the following command:
