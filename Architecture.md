@@ -61,7 +61,7 @@ You can draw borders around elements by using the Border element.
 ## LineBrush
 Consolonia draws lines via unicode box drawing characters. The default LineBrush uses single-line line style, but you can control the way it draws the lines by defining LineBrush explicitely.  
 
-![linestyles](images/linestyles.png)
+![image](https://github.com/user-attachments/assets/2043dcc8-d9a0-4177-a4df-479f32b83630)
 
 | LineStyle | Description |
 |-----------|-------------|
@@ -83,6 +83,18 @@ The single line and double line (and technically the Bold too) are magic because
     <TextBlock Text="Hello world" />
 </Border>
 ```
+
+You can specify multiple line styles to specify the linestyle for Left, Top, Right, Bottom styles.
+
+```xaml
+<Border BorderThickness="1">
+    <Border.BorderBrush>
+        <consolonia:LineBrush LineStyle="SingleLine DoubleLine SingleLine DoubleLine" Brush="DarkGreen" />
+     </Border.BorderBrush>
+     <TextBlock Text="LineStyle=SingleLine DoubleLine SingleLine DoubleLine" Background="AntiqueWhite" />
+</Border>
+```
+![image](https://github.com/user-attachments/assets/ed64b5b7-0e9c-480d-808e-77d5660db6ee)
 
 # Drawing Bitmaps
 Consolonia implements the ability to draw bitmaps by mapping to quad pixel characters.  It works, but the resolution is by definition limited due to the limiations of the console itself.
