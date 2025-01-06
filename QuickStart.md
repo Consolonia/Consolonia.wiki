@@ -1,5 +1,5 @@
 
-The quickest way to get started is to install the dotnet template and create a project.
+The quickest way to get started is to install the dotnet template and create a project using the template:
 ```
 dotnet new install Consolonia.Templates
 dotnet new consolonia.app
