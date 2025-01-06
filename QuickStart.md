@@ -6,7 +6,7 @@ dotnet new consolonia.app
 dotnet run
 ```
 
-But you can also follow this quick start tutorial to creating a Consolonia application by hand.
+Or you can also follow this quick start tutorial to creating a Consolonia application by hand.
 
 # 1. Create a new project
 Create a new console based application by running the following command:
