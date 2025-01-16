@@ -43,7 +43,7 @@ There are 2 basic reasons for things not working:
 1. Layout is different for console applications
 2. There are features you are using which aren't supported on console applications.
 
-## Define console layout for your app 
+## Customize the layout for your console app 
 If you read up on the [architecture](Architecture) you will know that the biggest difference between a GUI application and character based application is that all pixels equate to characters.  The primary styling you need to do is to adjust your style to layout correctly using character based units.
 
 This is pretty easy, it basically means wherever you have pixel based units you probably need to make sure they are changeable. Avalonia has powerful system for doing this either via static resources or styles:
@@ -77,3 +77,12 @@ Assuming you have a class on the resource like this:
    <Border class="card" BorderBrush="Black"...>
 ```
 
+Any place you are doing definitions that would be thickness you will want to make sure they are changed using a stylesheet
+* Margin, Padding, Width, Height, Spacing, BorderThickness, etc.
+
+## Dealing with features that are not supported.
+While Avalonia is very rich in it's capabilities, and Consolonia supports them to the extent that it can, there are just some things you can't do in a character based application.
+
+For example doing arbitrary transforms on elements (rotating and skewing text and line drawings, etc) are only possible with a pixel based interface. 
+
+Your application logic and behavior will need to be compatible with the constraints of the platform.
