@@ -39,8 +39,8 @@ We don't need a MainWindow in the new project, as the application we are using i
 # Making it work
 At this point, you should be able to run the application.  Odds are it won't look great, and may not even be functional.
 
-There are 2 basic reasons for things not working:
-1. Layout is different for console applications
+There are 2 primary reasons for things not working:
+1. Layout is different for console character based applications
 2. There are features you are using which aren't supported on console applications.
 
 ## Customize the layout for your console app 
