@@ -6,7 +6,7 @@
 * [Controls](/jinek/Consolonia/wiki/Controls)
 * [Themes](/jinek/Consolonia/wiki/Themes)
 * [Unit Tests](/jinek/Consolonia/wiki/Unit-Testing)
-* [Add Console Platform to App](/jinek/Consolonia/wiki/Add-Console-platform-to-existing-App)
+* [Add Console Platform](/jinek/Consolonia/wiki/Add-Console-Platform)
 * [Packages](/jinek/Consolonia/wiki/Packages)
 * [Tools](/jinek/Consolonia/wiki/Tools)
 * [Blazor](/jinek/Consolonia/wiki/Blazor)
