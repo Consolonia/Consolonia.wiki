@@ -1,6 +1,7 @@
 * [Home](/jinek/Consolonia/wiki)
 * [Architecture](/jinek/Consolonia/wiki/Architecture)
 * [Quick Start](/jinek/Consolonia/wiki/QuickStart)
+* [Add Console Platform to App](/jinek/Consolonia/wiki/Add-Console-platform-to-existing-App)
 * [Application](/jinek/Consolonia/wiki/Application)
 * [Dialogs](/jinek/Consolonia/wiki/Dialogs)
 * [Controls](/jinek/Consolonia/wiki/Controls)
