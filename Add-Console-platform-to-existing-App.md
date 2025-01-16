@@ -2,7 +2,7 @@ If you have an existing Avalonia multi-platform application it is easy to make i
 
 ![image](https://github.com/user-attachments/assets/bb04fd37-e6fb-4d03-8665-b778605cc125)
 
-# Create the Console platform project
+# Add new Consolonia platform project
 We want to create a Consolonia based project which represents running the application in console mode. 
 
 ## Step 1 - Add a Consolonia project to your solution.
