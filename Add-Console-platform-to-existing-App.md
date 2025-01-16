@@ -77,12 +77,13 @@ Assuming you have a class on the resource like this:
    <Border class="card" BorderBrush="Black"...>
 ```
 
-Any place you are doing definitions that would be thickness you will want to make sure they are changed using a stylesheet
+Any markup which has hard coded pixel based units you will want to make are can be customized using a stylesheet
 * Margin, Padding, Width, Height, Spacing, BorderThickness, etc.
 
 ## Dealing with features that are not supported.
-While Avalonia is very rich in it's capabilities, and Consolonia supports them to the extent that it can, there are just some things you can't do in a character based application.
+Avalonia is very rich in its capabilities and Consolonia supports those features to the extent that it can, but there are just some things you can't do in a character based application.
 
-For example doing arbitrary transforms on elements (rotating and skewing text and line drawings, etc) are only possible with a pixel based interface. 
+For example: doing arbitrary transforms on elements (rotating and skewing text and line drawings, etc) are only possible with a pixel based interface. 
 
-Your application logic and behavior will need to be compatible with the constraints of the platform.
+Your application logic and behavior will need to be compatible with the constraints of the platform. The degree you can share code and layout and how you do that is entirely beyond the scope of a tutorial.
+
