@@ -1,0 +1,79 @@
+If you have an existing Avalonia multi-platform application it is easy to make it work as a Console app using Consolonia.
+
+![image](https://github.com/user-attachments/assets/bb04fd37-e6fb-4d03-8665-b778605cc125)
+
+> NOTE: These instructions assume you have the Consolonia.Templates installed ```dotnet new install Consolonia.Templates``` 
+
+# Create the Console platform project
+We want to create a Consolonia based project which represents running the application in console mode. 
+
+## Step 1 - Add a Consolonia project to your solution.
+If you are following the naming pattern of **HexView.Desktop**, I recommend calling it **HexView.Console**
+
+![image](https://github.com/user-attachments/assets/1a07b105-9e7e-4454-aa75-95d045350479)
+
+## Step 2 - Add project reference to your shared assembly project
+We want to use the application definition that is in the shared project, so just like your .Desktop project we add a reference to it.
+![image](https://github.com/user-attachments/assets/c44aa599-a812-4ce2-9e3d-28f27578b385)
+
+## Step 3 - Derive from existing app in the shared project
+We want to be able to define new console appropriate styles for the console application, but we also want all of the existing
+app definitions to be shared. 
+
+To do that we can simply change the App class to derive from the existing application definition in the shared project.
+
+The resulting app definition should look like this.
+```CSharp
+    public class App : HexView.App
+    {
+        public override void Initialize()
+        {
+            AvaloniaXamlLoader.Load(this);
+        }
+    }
+```
+
+## Step 4 - Delete MainWindow from the new console project
+We don't need a MainWindow in the new project, as the application we are using is defined in the shared project.
+
+# Making it work
+At this point, you should be able to run the application.  Odds are it won't look great, and may not even be functional.
+
+There are 2 basic reasons for things not working:
+1. Layout is different for console applications
+2. There are features you are using which aren't supported on console applications.
+
+## Define console layout for your app 
+If you read up on the [architecture](Architecture) you will know that the biggest difference between a GUI application and character based application is that all pixels equate to characters.  The primary styling you need to do is to adjust your style to layout correctly using character based units.
+
+This is pretty easy, it basically means wherever you have pixel based units you probably need to make sure they are changeable. Avalonia has powerful system for doing this either via static resources or styles:
+* **StaticResources**- Change your layout to bind to well-known static resources that are defined in your app.axaml
+* **Styles** - use Style Selectors to customize your layout
+
+These styles can be defined in the Project.Console app.axaml so that they override the styles that you might have in the original app.axaml.
+
+Here's an example of using static resources:
+```xaml
+<Application.Resources>
+  <x:Double x:Key="Spacing">1</x:Double>
+  <Thickness x:Key="FullMargin">1,1,1,1</Thickness>
+</Application.Resources>
+```
+With references:
+```xaml
+   <Border BorderThickness="{StaticResource FullMargin}" BorderBrush="Black"...>
+```
+
+And here's an example using styles
+```xaml
+<Application.Styles>
+  <Style Selector="Border.card">
+     <Setting Property="BorderThickness" Value="1,1,1,1"/>
+   </Style>
+</Application.Styles>
+```
+Assuming you have a class on the resource like this:
+```xaml
+   <Border class="card" BorderBrush="Black"...>
+```
+
