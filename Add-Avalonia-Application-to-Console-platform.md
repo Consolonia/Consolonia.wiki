@@ -2,12 +2,12 @@ If you have an existing Avalonia multi-platform application it is easy to make i
 
 ![image](https://github.com/user-attachments/assets/bb04fd37-e6fb-4d03-8665-b778605cc125)
 
-> NOTE: These instructions assume you have the Consolonia.Templates installed ```dotnet new install Consolonia.Templates``` 
-
 # Create the Console platform project
 We want to create a Consolonia based project which represents running the application in console mode. 
 
 ## Step 1 - Add a Consolonia project to your solution.
+> NOTE: These instructions assume you have the Consolonia.Templates installed ```dotnet new install Consolonia.Templates``` 
+
 If you are following the naming pattern of **HexView.Desktop**, I recommend calling it **HexView.Console**
 
 ![image](https://github.com/user-attachments/assets/1a07b105-9e7e-4454-aa75-95d045350479)
