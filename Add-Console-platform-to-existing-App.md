@@ -13,14 +13,15 @@ If you are following the naming pattern of **HexView.Desktop**, I recommend call
 ![image](https://github.com/user-attachments/assets/1a07b105-9e7e-4454-aa75-95d045350479)
 
 ## Step 2 - Add project reference to your shared assembly project
-We want to use the application definition that is in the shared project, so just like your .Desktop project we add a reference to it.
+The new console project is the runtime host for your project. Just like any platform project (.Desktop, .Android, etc.) you need to add a project reference to your shared definitions so it can host them on the platform.
+
 ![image](https://github.com/user-attachments/assets/c44aa599-a812-4ce2-9e3d-28f27578b385)
 
 ## Step 3 - Derive from existing app in the shared project
 We want to be able to define new console appropriate styles for the console application, but we also want all of the existing
 app definitions to be shared. 
 
-To do that we can simply change the App class to derive from the existing application definition in the shared project.
+To do that we can simply change the App base class to be the existing Avalonia Application definition in the shared project.
 
 The resulting app definition should look like this.
 ```CSharp
