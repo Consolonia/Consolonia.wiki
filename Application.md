@@ -1,4 +1,3 @@
-# Application
 A consolonia app is just an Avalonia app, there is nothing different. 
 
 Just like any avalonia app the main tasks for the application is to:
@@ -6,7 +5,7 @@ Just like any avalonia app the main tasks for the application is to:
 * Define the initial startup window - **MainWindow**
 * Define an application which instanties the view (and datacontexts etc) accordingly.
 
-## Defining MainView
+# Defining MainView
 The main view is any layout you want to have be visible for a single-page application.
 ```xaml
 <UserControl xmlns="https://github.com/avaloniaui"
@@ -25,7 +24,7 @@ The main view is any layout you want to have be visible for a single-page applic
 </UserControl>
 ```
 
-## Defining MainWindow
+# Defining MainWindow
 If you are running on a desktop style application (IClassicDesktopApplicationLifeTime) you need a layout which
 is a component which derives from `Window` class. 
 
@@ -42,7 +41,7 @@ is a component which derives from `Window` class.
 </Window>
 ```
 
-## Defining the application
+# Defining the application
 Define an application xaml file
 ```xaml
 <Application xmlns="https://github.com/avaloniaui"
