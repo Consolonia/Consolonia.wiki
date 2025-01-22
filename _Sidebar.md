@@ -9,4 +9,4 @@
 * [Multiple Platforms](/jinek/Consolonia/wiki/Multiple-Platforms)
 * [Packages](/jinek/Consolonia/wiki/Packages)
 * [Tools](/jinek/Consolonia/wiki/Tools)
-* [Blazor](/jinek/Consolonia/wiki/Blazor)
+* [Blazor](/jinek/Consolonia/wiki/Consolonia.Blazor)
