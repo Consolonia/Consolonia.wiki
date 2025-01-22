@@ -55,7 +55,7 @@ Define an application xaml file
 </Application>
 ```
 
-And a backing C# file for it which instanticates 
+And a backing C# file for it which creates the MainWindow/MainView as appropriate:
 ```cs
 public partial class App : Application
 {
