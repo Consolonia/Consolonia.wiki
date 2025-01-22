@@ -36,7 +36,6 @@ public static AppBuilder BuildAvaloniaApp()
 
 @namespace Example.Blazor.Components
 
-<Window Title="Blazor Bindings for Consolonia" Topmost="true">
      <StackPanel Orientation="Orientation.Vertical" VerticalAlignment="VerticalAlignment.Center">
         @if (showCounter)
         {
@@ -50,7 +49,6 @@ public static AppBuilder BuildAvaloniaApp()
             <Button OnClick="@OnExit">Exit</Button>
         </StackPanel>
     </StackPanel> 
-</Window>
 
 @code {
     int counter = 0;
