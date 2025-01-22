@@ -1,50 +1,80 @@
-The `ConosoloniaApplication` is just like the normal Avalonia Application, but instead of deriving from `Application` you derive from `ConsoloniaApplication`.
+# Application
+A consolonia app is just an Avalonia app, there is nothing different. 
 
-The main tasks for the application is to
-* Define the initial startup window 
-* Defining the application resources (like styles, themes, etc.)
+Just like any avalonia app the main tasks for the application is to:
+* Define an initial View **MainView** 
+* Define the initial startup window - **MainWindow**
+* Define an application which instanties the view (and datacontexts etc) accordingly.
 
-# Defining the startup window
-The startup window of the application must be a component which derives from `Window` class. 
+## Defining MainView
+The main view is any layout you want to have be visible for a single-page application.
+```xaml
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:console="https://github.com/jinek/consolonia"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="ConsoloniaAppTemplate.MainView">
+    <StackPanel VerticalAlignment="Center"
+                HorizontalAlignment="Center">
+        <TextBlock Text="Welcome to Consolonia!" />
+        <Button Content="_Exit"
+                Click="OnExit" />
+    </StackPanel>
+</UserControl>
+```
 
-You can define the startup window like in an avalonia application
-```csharp
-public class MyApplication : ConsoloniaApplication
+## Defining MainWindow
+If you are running on a desktop style application (IClassicDesktopApplicationLifeTime) you need a layout which
+is a component which derives from `Window` class. 
+
+```xaml
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:console="https://github.com/jinek/consolonia"
+        xmlns:local="clr-namespace:MyApplication"
+        x:Class="ConsoloniaAppTemplate.MainWindow"
+        Title="Consolonia">
+        <local:MainView />
+</Window>
+```
+
+## Defining the application
+Define an application xaml file
+```xaml
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:themes="clr-namespace:Consolonia.Themes;assembly=Consolonia.Themes"
+             x:Class="ConsoloniaAppTemplate.App"
+             RequestedThemeVariant="Default">
+    <Application.Styles>
+        <themes:MaterialTheme />
+    </Application.Styles>
+</Application>
+```
+
+And a backing C# file for it which instanticates 
+```cs
+public partial class App : Application
 {
+    public override void Initialize()
+    {
+        AvaloniaXamlLoader.Load(this);
+    }
+
     public override void OnFrameworkInitializationCompleted()
     {
-        if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
-        {
-            desktop.MainWindow = new MyMainWindow();
-        }
+        if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktopLifetime)
+            desktopLifetime.MainWindow = new MainWindow();
+        else if (ApplicationLifetime is ISingleViewApplicationLifetime singleLifetime)
+            singleLifetime.MainView = new MainView();
+
         base.OnFrameworkInitializationCompleted();
     }
 }
 ```
-or you can use the ConsoloniaApplication<TWindow> class to make it easier:
 
-```csharp
-public class MyApplication : ConsoloniaApplication<MyMainWindow>
-{
-    public MyApplication()
-    {
-        // Initialize the application
-    }
-}
-```
-
-
-# Define application resources 
-The application class defines a global `Resources` and `Styles` properties which allows you to set global resources for your application. 
-It is very common to define the theme in the Application. 
-
-```csharp
-class MyApp : ConsoloniaApplication<MyMainWindow>
-{
-    public MyApp()
-    {
-        Styles.Add(new MaterialTheme());
-    }
-}
-```
 
