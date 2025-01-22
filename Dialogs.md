@@ -8,9 +8,9 @@ The DialogWindow encapsulates all of the logic to create the popup window.
 The base class for dialog windows is the `DialogWindow` class, so to define a dialog you create an element which derives from `DialogWindow`
 
 ```xaml
-<controls:DialogWindow xmlns="https://github.com/avaloniaui"
+<console:DialogWindow xmlns="https://github.com/avaloniaui"
                        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-                       xmlns:controls="clr-namespace:Consolonia.Core.Controls;assembly=Consolonia.Core"
+                       xmlns:console="https://github.com/jinek/consolonia"
                        HorizontalAlignment="Center"
                        VerticalAlignment="Center"
                        x:Class="Consolonia.Gallery.Gallery.GalleryViews.SomeDialogWindow">
@@ -22,7 +22,7 @@ The base class for dialog windows is the `DialogWindow` class, so to define a di
                 VerticalAlignment="Bottom"
                 Click="DoSomethingButton_Clicked" />
     </Panel>
-</controls:DialogWindow>
+</console:DialogWindow>
 ```
 
 ## Show a Dialog
