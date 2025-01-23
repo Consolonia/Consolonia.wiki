@@ -8,6 +8,13 @@ dotnet run
 
 Or you can also follow this quick start tutorial to creating a Consolonia application by hand.
 
+A consolonia app is just an Avalonia app, there is nothing different. 
+
+Just like any avalonia app the main tasks for the application is to:
+* Define an initial View **MainView** 
+* Define the initial startup window - **MainWindow**
+* Define an application which creates the view (and datacontexts etc) accordingly.
+
 # 1. Create a new project
 Create a new console based application by running the following command:
 ```bash
@@ -38,8 +45,7 @@ namespace HelloWorld
 
         public static AppBuilder BuildAvaloniaApp()
         {
-            // NOTE: replace ConsoloniaApplication<MainWindow> with your own custom app if you want to define an App.axaml
-            return AppBuilder.Configure<ConsoloniaApplication<MainWindow>>()
+            return AppBuilder.Configure<App>()
                 .UseConsolonia()
                 .UseAutoDetectedConsole()
                 .LogToException();
@@ -48,30 +54,83 @@ namespace HelloWorld
 }
 ```
 
-# 4. Create a MainWindow.axaml file
-Create a new file called `MainWindow.axaml` in the project directory with the following content:
+# 4. Create a MainView 
+The main view is the real layout for your application
 ```xaml
-<Window xmlns="https://github.com/avaloniaui"
-        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Hello World Application"
-        x:Class="HelloWorld.MainWindow">
-    Hello world!
-</Window>
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:console="https://github.com/jinek/consolonia"
+             x:Class="HelloWorld.MainView">
+    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+        <TextBlock Text="Welcome to Consolonia!" />
+        <Button Content="_Exit" Click="OnExit" />
+    </StackPanel>
+</UserControl>
 ```
-
-# 5. Create MainWindow.axaml.cs file
-Create a new file called `MainWindow.axaml.cs` in the project directory with the following content:
-```csharp
+With code behind file `MainView.axaml.cs`
+```cs
+using Avalonia;
 using Avalonia.Controls;
+using Avalonia.Controls.ApplicationLifetimes;
+using Avalonia.Interactivity;
 
 namespace HelloWorld
 {
-    public partial class MainWindow : Window
+    public partial class MainView : UserControl
     {
-        public MainWindow ()
+        public MainView()
         {
             InitializeComponent();
         }
+
+        private void OnExit(object sender, RoutedEventArgs e)
+        {
+            var lifetime = Application.Current!.ApplicationLifetime as IControlledApplicationLifetime;
+            lifetime.Shutdown();
+        }
+    }
+}
+```
+
+# 5. Defining the application
+The application is just an Avalonia application which intializes the MainView
+
+Create HelloWorldApp.axaml file
+```xaml
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:console="https://github.com/jinek/consolonia"
+             x:Class="HelloWorld.App"
+             RequestedThemeVariant="Default">
+    <Application.Styles>
+        <console:MaterialTheme />
+    </Application.Styles>
+</Application>
+```
+
+And a backing C# file `App.axaml.cs`
+```cs
+using Avalonia;
+using Avalonia.Controls.ApplicationLifetimes;
+using Avalonia.Markup.Xaml;
+
+namespace HelloWorld;
+
+public partial class App : Application
+{
+    public override void Initialize()
+    {
+        AvaloniaXamlLoader.Load(this);
+    }
+
+    public override void OnFrameworkInitializationCompleted()
+    {
+        if (ApplicationLifetime is ISingleViewApplicationLifetime singleLifetime)
+        {
+            singleLifetime.MainView = new MainView();
+        }
+
+        base.OnFrameworkInitializationCompleted();
     }
 }
 ```
