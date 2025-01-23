@@ -8,12 +8,12 @@ dotnet run
 
 Or you can also follow this quick start tutorial to creating a Consolonia application by hand.
 
-A consolonia app is just an Avalonia app, there is nothing different. 
+A consolonia app is just an Avalonia app with different platform defined and different layout.
 
-Just like any avalonia app the main tasks for the application is to:
-* Define an initial View **MainView** 
-* Define the initial startup window - **MainWindow**
-* Define an application which creates the view (and datacontexts etc) accordingly.
+Just like any avalonia app the main tasks to create an application is:
+* Define a program which loads the avalonia environment for the platform.
+* Define a View **MainView** 
+* Define an application which creates the view
 
 # 1. Create a new project
 Create a new console based application by running the following command:
@@ -54,8 +54,8 @@ namespace HelloWorld
 }
 ```
 
-# 4. Create a MainView 
-The main view is the real layout for your application
+# 4. Create a view
+The main view is the layout for your application
 ```xaml
 <UserControl xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
@@ -92,8 +92,8 @@ namespace HelloWorld
 }
 ```
 
-# 5. Defining the application
-The application is just an Avalonia application which intializes the MainView
+# 5. Define the application
+The application is just like any normal application running for a platform. Consolonia as platform is ISingleViewApplicationLifetime, and so the app simply instantiates the view and binds it to the lifetime.
 
 Create HelloWorldApp.axaml file
 ```xaml
@@ -108,7 +108,7 @@ Create HelloWorldApp.axaml file
 </Application>
 ```
 
-And a backing C# file `App.axaml.cs`
+And the backing C# file `App.axaml.cs`
 ```cs
 using Avalonia;
 using Avalonia.Controls.ApplicationLifetimes;
