@@ -32,7 +32,7 @@ public static AppBuilder BuildAvaloniaApp()
 ```razor
 @page "/"
 @inject INavigation navigation
-@inject IClassicDesktopStyleApplicationLifetime lifetime
+@inject ISingleViewApplicationLifetime lifetime
 
 @namespace Example.Blazor.Components
 
@@ -88,7 +88,7 @@ Things to note:
 * Conditional layout of elements
 * Full intellisense for renaming going to code behind autocomplete etc.
 * injection of **INavigation** so you can push and pop views off of the nav stack
-* injection of **IClassicDesktopStyleApplicationLifetime** so you can access Args and shutdown the app.
+* injection of **ISingleViewApplicationLifetime** 
 * HOT RELOAD. simple save the file and your view gets rebuilt and rerendered!
 
 ![blazor](https://github.com/user-attachments/assets/ae1ba484-b3a9-46c6-8c1b-99026e7f924c)
