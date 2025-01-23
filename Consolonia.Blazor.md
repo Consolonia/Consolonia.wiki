@@ -91,8 +91,7 @@ Things to note:
 * injection of **IClassicDesktopStyleApplicationLifetime** so you can access Args and shutdown the app.
 * HOT RELOAD. simple save the file and your view gets rebuilt and rerendered!
 
-![image](https://github.com/user-attachments/assets/c38ed3d5-6f7d-4ff0-b0b0-36d7eed7cf4c)
-
+![blazor](https://github.com/user-attachments/assets/ae1ba484-b3a9-46c6-8c1b-99026e7f924c)
 
 
 
