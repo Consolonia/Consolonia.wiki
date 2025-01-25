@@ -28,7 +28,6 @@ Current list of controls and support status
 | IStorage.OpenFilePicker   | ✅       |              |
 | Istorage.OpenFolderPicker | ✅       |              |
 | Istorage.SaveFilePicker   | ✅       |              |
-| DragAndDrop               | ❔      |              |
 | Expander                  | ❌      |              |
 | Flyouts                   | ✅       |              |
 | Focus                     | ✅       |              |
