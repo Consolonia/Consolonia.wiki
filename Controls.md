@@ -24,6 +24,7 @@ Current list of controls and support status
 | DataGrid                  | ✅       |              |
 | DataValidation            | ✅       |              |
 | Date/TimePicker           | ✅       |              |
+| DragDrop                  | ✅       |              |
 | IStorage.OpenFilePicker   | ✅       |              |
 | Istorage.OpenFolderPicker | ✅       |              |
 | Istorage.SaveFilePicker   | ✅       |              |
