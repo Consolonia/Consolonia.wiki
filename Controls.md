@@ -51,7 +51,7 @@ Current list of controls and support status
 | ToggleSwitch              | ❌      |              |
 | ToolTip                   | ✅       | Sort of works, template needs layout fixed |
 | TransistionContentControl | ❔      |              |
-| TreeView                  | ❌      |              |
+| TreeView                  | ✅     |              |
 | ViewBox                   | ✅       |              |
 | HeaderedContentControl    | ❌      |              |
 
