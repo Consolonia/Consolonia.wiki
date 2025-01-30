@@ -16,7 +16,7 @@ Current list of controls and support status
 | Canvas                    | ✅       |              |
 | Carousel                  | ❔      |              |
 | Checkbox                  | ✅       |              |
-| Clipboard                 | ✅       |             |
+| Clipboard                 | ✅       | Linux/Win32 (MacOs not tested) |
 | ColorPicker               | ❌      |              |
 | ComboBox                  | ✅       |              |
 | ContextFlyout             | ❔      |              |
