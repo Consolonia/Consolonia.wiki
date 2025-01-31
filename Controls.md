@@ -1,4 +1,4 @@
-# Current list of controls and support status
+# Current controls status
 
 | Control Name              | Status | Notes        |
 | ------------------------- | ------ | ------------ |
@@ -59,9 +59,11 @@
 ❌ = Not Implemented/needs template
 ❔= Not certain
 
-# 
+# Current Services status
+
 | Service Name              | Status | Notes        |
 | ------------------------- | ------ | ------------ |
+| ISingleViewApplicationLifetime | ✅| |
 | IClipboard  | ✅      |              |
 | IStorageXX | ✅      |              |
 | ILauncher | ✅ | |
