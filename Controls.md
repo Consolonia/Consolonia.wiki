@@ -1,4 +1,4 @@
-Current list of controls and support status
+# Current list of controls and support status
 
 | Control Name              | Status | Notes        |
 | ------------------------- | ------ | ------------ |
@@ -54,6 +54,19 @@ Current list of controls and support status
 | TreeView                  | ✅     |              |
 | ViewBox                   | ✅       |              |
 | HeaderedContentControl    | ❌      |              |
+
+✅ = Works
+❌ = Not Implemented/needs template
+❔= Not certain
+
+# 
+| Service Name              | Status | Notes        |
+| ------------------------- | ------ | ------------ |
+| IClipboard  | ✅      |              |
+| IStorageXX | ✅      |              |
+| ILauncher | ✅ | |
+
+
 
 ✅ = Works
 ❌ = Not Implemented/needs template
