@@ -19,8 +19,8 @@
 | Clipboard                 | ✅       | Linux/Win32 (MacOs not tested) |
 | ColorPicker               | ❌      |              |
 | ComboBox                  | ✅       |              |
-| ContextFlyout             | ❔      |              |
-| ContextMenu               | ❔      |              |
+| ContextFlyout             | ✅      |              |
+| ContextMenu               | ✅     |              |
 | DataGrid                  | ✅       |              |
 | DataValidation            | ✅       |              |
 | Date/TimePicker           | ✅       |              |
