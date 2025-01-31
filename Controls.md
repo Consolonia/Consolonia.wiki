@@ -65,9 +65,12 @@
 | ------------------------- | ------ | ------------ |
 | ISingleViewApplicationLifetime | ✅| |
 | IClipboard  | ✅      |              |
-| IStorageXX | ✅      |              |
+| IStorageProvider | ✅      |              |
 | ILauncher | ✅ | |
-
+| IInsetsManager | ❌| Not applicable |
+| IScreenImpl| ✅| Represents current console window |
+| ITextInputMethodImpl| ❌|  |
+| ISystemNavigationManagerImpl | ❌| TODO |
 
 
 ✅ = Works
