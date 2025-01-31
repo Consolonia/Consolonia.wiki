@@ -7,8 +7,8 @@ Current list of controls and support status
 | Button                    | ✅       |              |
 | ToggleButton              | ✅      |              |
 | RepeatButton              | ✅      |              |
-| HyperlinkButton           | ❔      |              |
-| DropDownButton            | ❔      |              |
+| HyperlinkButton           | ✅      |              |
+| DropDownButton            | ✅      |              |
 | SplitButton               | ❔      |              |
 | ToggleSplitButton         | ❔      |              |
 | ButtonSpinner             | ❔      |              |
@@ -48,7 +48,7 @@ Current list of controls and support status
 | TextBox                   | ✅       |              |
 | TextBlock                 | ✅       |              |
 | Themes                    | ✅       |              |
-| ToggleSwitch              | ❌      |              |
+| ToggleSwitch              | ✅      |              |
 | ToolTip                   | ✅       | Sort of works, template needs layout fixed |
 | TransistionContentControl | ❔      |              |
 | TreeView                  | ✅     |              |
