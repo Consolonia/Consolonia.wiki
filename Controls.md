@@ -50,7 +50,6 @@
 | Slider                    | ❌      |              |
 | StackPanel  | ✅       |              |
 | TabControl                | ✅       |              |
-| TabStrip                  | ❔      |              |
 | TextBox                   | ✅       |              |
 | TextBlock                 | ✅       |              |
 | Themes                    | ✅       |              |
