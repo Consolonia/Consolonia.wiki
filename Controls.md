@@ -31,6 +31,7 @@
 | Expander                  | ✅      |              |
 | Flyouts                   | ✅       |              |
 | Focus                     | ✅       |              |
+| Grid | ✅       |              |
 | Image                     | ✅       |              |
 | Label                     | ✅       |              |
 | ListBox                   | ✅       |              |
@@ -43,6 +44,7 @@
 | SelectableTextBlock       | ✅       |              |
 | ScrollViewer              | ✅       |              |
 | Slider                    | ❌      |              |
+| StackPanel  | ✅       |              |
 | TabControl                | ✅       |              |
 | TabStrip                  | ❔      |              |
 | TextBox                   | ✅       |              |
