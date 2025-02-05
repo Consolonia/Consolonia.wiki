@@ -29,6 +29,7 @@
 | Flyouts                   | ✅       |              |
 | Focus                     | ✅       |              |
 | Grid | ✅       |              |
+| HeaderedContentControl    | ❌      |              |
 | Image                     | ✅       |              |
 | ItemsControl | ✅      |              |
 | ItemsRepeater | ✅      |              |
@@ -58,7 +59,8 @@
 | TransistionContentControl | ❔      |              |
 | TreeView                  | ✅     |              |
 | ViewBox                   | ✅       |              |
-| HeaderedContentControl    | ❌      |              |
+| Window | ❌       | not applicable, it's singleview |
+| WrapPanel | ✅       |              |
 
 ✅ = Works
 ❌ = Not Implemented/needs template
