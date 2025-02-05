@@ -29,6 +29,7 @@
 | Flyouts                   | ✅       |              |
 | Focus                     | ✅       |              |
 | Grid | ✅       |              |
+| GridSplitter | ✅       |              |
 | HeaderedContentControl    | ❌      |              |
 | Image                     | ✅       |              |
 | ItemsControl | ✅      |              |
