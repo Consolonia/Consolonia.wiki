@@ -35,7 +35,7 @@
 | ItemsRepeater | ✅      |              |
 | Label                     | ✅       |              |
 | ListBox                   | ✅       |              |
-| MaskedTextbox | ❔       |              |
+| MaskedTextbox | ✅       |              |
 | Menu/MenuItem                      | ✅       |              |
 | Notification              | ❌      |              |
 | NumericUpDown             | ❔      |              |
