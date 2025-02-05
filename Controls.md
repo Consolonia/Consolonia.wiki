@@ -25,9 +25,8 @@
 | Date/TimePicker           | ✅       |              |
 | DockPanel           | ✅       |              |
 | DragDrop                  | ✅       |              |
-| IStorage.OpenFilePicker   | ✅       |              |
-| Istorage.OpenFolderPicker | ✅       |              |
-| Istorage.SaveFilePicker   | ✅       |              |
+| ItemsControl | ✅      |              |
+| ItemsRepeater | ✅      |              |
 | Expander                  | ✅      |              |
 | Flyouts                   | ✅       |              |
 | Focus                     | ✅       |              |
