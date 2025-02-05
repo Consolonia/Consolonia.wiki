@@ -2,7 +2,7 @@
 
 | Control Name              | Status | Notes        |
 | ------------------------- | ------ | ------------ |
-| AutoCompleteBox           | ❔      |              |
+| AutoCompleteBox           | ✅      |              |
 | Border                    | ✅      |              |
 | Button                    | ✅       |              |
 | ToggleButton              | ✅      |              |
@@ -28,7 +28,7 @@
 | IStorage.OpenFilePicker   | ✅       |              |
 | Istorage.OpenFolderPicker | ✅       |              |
 | Istorage.SaveFilePicker   | ✅       |              |
-| Expander                  | ❌      |              |
+| Expander                  | ✅      |              |
 | Flyouts                   | ✅       |              |
 | Focus                     | ✅       |              |
 | Image                     | ✅       |              |
@@ -49,7 +49,7 @@
 | TextBlock                 | ✅       |              |
 | Themes                    | ✅       |              |
 | ToggleSwitch              | ✅      |              |
-| ToolTip                   | ✅       | Sort of works, template needs layout fixed |
+| ToolTip                   | ✅       |     |
 | TransistionContentControl | ❔      |              |
 | TreeView                  | ✅     |              |
 | ViewBox                   | ✅       |              |
