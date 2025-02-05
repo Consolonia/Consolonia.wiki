@@ -16,7 +16,6 @@
 | Canvas                    | ✅       |              |
 | Carousel                  | ❔      |              |
 | Checkbox                  | ✅       |              |
-| Clipboard                 | ✅       |  |
 | ColorPicker               | ❌      |              |
 | ComboBox                  | ✅       |              |
 | ContextFlyout             | ✅      |              |
