@@ -16,7 +16,7 @@
 | Canvas                    | ✅       |              |
 | Carousel                  | ❔      |              |
 | Checkbox                  | ✅       |              |
-| Clipboard                 | ✅       | Linux/Win32 (MacOs not tested) |
+| Clipboard                 | ✅       |  |
 | ColorPicker               | ❌      |              |
 | ComboBox                  | ✅       |              |
 | ContextFlyout             | ✅      |              |
