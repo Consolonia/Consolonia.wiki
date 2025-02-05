@@ -23,6 +23,7 @@
 | DataGrid                  | ✅       |              |
 | DataValidation            | ✅       |              |
 | Date/TimePicker           | ✅       |              |
+| DockPanel           | ✅       |              |
 | DragDrop                  | ✅       |              |
 | IStorage.OpenFilePicker   | ✅       |              |
 | Istorage.OpenFolderPicker | ✅       |              |
