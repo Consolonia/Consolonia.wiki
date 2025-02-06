@@ -5,7 +5,7 @@
 | AutoCompleteBox           | ✅      |              |
 | Border                    | ✅      |              |
 | Button                    | ✅       |              |
-| ButtonSpinner             | ❔      |              |
+| ButtonSpinner             | ✅      |              |
 | Calendar                  | ✅       |              |
 | Canvas                    | ✅       |              |
 | Carousel                  | ❔      |              |
@@ -25,7 +25,7 @@
 | Focus                     | ✅       |              |
 | Grid | ✅       |              |
 | GridSplitter | ✅       |              |
-| HeaderedContentControl    | ❌      |              |
+| HeaderedContentControl    | ✅      |              |
 | HyperlinkButton           | ✅      |              |
 | Image                     | ✅       |              |
 | ItemsControl | ✅      |              |
@@ -35,7 +35,7 @@
 | MaskedTextbox | ✅       |              |
 | Menu/MenuItem                      | ✅       |              |
 | Notification              | ❌      |              |
-| NumericUpDown             | ❔      |              |
+| NumericUpDown             | ✅      |              |
 | Panel | ✅       |              |
 | ProgressBar               | ✅       |              |
 | RadioButton               | ✅       |              |
@@ -56,7 +56,7 @@
 | ToggleSplitButton         | ✅      |              |
 | ToggleSwitch              | ✅      |              |
 | ToolTip                   | ✅       |     |
-| TransistionContentControl | ❔      |              |
+| TransistionContentControl | ✅      |              |
 | TreeView                  | ✅     |              |
 | ViewBox                   | ✅       |              |
 | Window | ❌       | not applicable, it's singleview |
