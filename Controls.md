@@ -48,7 +48,7 @@
 | ScrollViewer              | ✅       |              |
 | SelectableTextBlock       | ✅       |              |
 | Separater | ✅        |              |
-| Slider                    | ❌      |              |
+| Slider                    | ✅      |              |
 | StackPanel  | ✅       |              |
 | TabControl                | ✅       |              |
 | TextBox                   | ✅       |              |
