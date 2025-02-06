@@ -10,7 +10,7 @@
 | Canvas                    | ✅       |              |
 | Carousel                  | ❔      |              |
 | Checkbox                  | ✅       |              |
-| ColorPicker               | ❌      |              |
+| ColorPicker               | ❌      |   Volunteers?           |
 | ComboBox                  | ✅       |              |
 | ContextFlyout             | ✅      |              |
 | ContextMenu               | ✅     |              |
