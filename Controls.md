@@ -34,7 +34,7 @@
 | ListBox                   | ✅       |              |
 | MaskedTextbox | ✅       |              |
 | Menu/MenuItem                      | ✅       |              |
-| Notification              | ❌      |              |
+| Notification              | ✅      |              |
 | NumericUpDown             | ✅      |              |
 | Panel | ✅       |              |
 | ProgressBar               | ✅       |              |
