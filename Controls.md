@@ -8,7 +8,7 @@
 | ButtonSpinner             | ✅      |              |
 | Calendar                  | ✅       |              |
 | Canvas                    | ✅       |              |
-| Carousel                  | ❔      |              |
+| Carousel                  | ✅      |              |
 | Checkbox                  | ✅       |              |
 | ColorPicker               | ❌      |   Volunteers?           |
 | ComboBox                  | ✅       |              |
