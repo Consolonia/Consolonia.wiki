@@ -1,167 +1,80 @@
-Console apps don't have the ability to use a system window for model dialogs, so Consolonia implements them as character based pop-up windows.
+Console apps don't have support for overlapping resizable windows, but Consolonia does. 
 
-# DialogWindow control
-The DialogWindow encapsulates all of the logic to create the popup window.
+# Window control
+We can't use the **Avalonia Windows** control straight up because it expects to have a native window system underneath it.
 
-![image](https://github.com/user-attachments/assets/8e1eaf05-1489-4706-82c9-c44ccaeedd7f)
+Instead, we have implemented our own **Window** control in the consolonia namspace which is 99% the same as the Avalonia one but which works using overlays on the main console surface.
 
-The base class for dialog windows is the `DialogWindow` class, so to define a dialog you create an element which derives from `DialogWindow`
+It has the standard properties for a window:
 
-```xaml
-<console:DialogWindow xmlns="https://github.com/avaloniaui"
-                       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-                       xmlns:console="https://github.com/jinek/consolonia"
-                       HorizontalAlignment="Center"
-                       VerticalAlignment="Center"
-                       x:Class="Consolonia.Gallery.Gallery.GalleryViews.SomeDialogWindow">
-    <Panel>
-        <TextBlock Text="Hello World" />    
-        <Button Content="DoSomething"
-                Name="DoSomethingButton"
-                HorizontalAlignment="Right"
-                VerticalAlignment="Bottom"
-                Click="DoSomethingButton_Clicked" />
-    </Panel>
-</console:DialogWindow>
+Property | Description
+-- | --
+Title | The window title
+Icon | The window icon (as normal Content not an IIcon)
+SizeToContent | Describes the window's auto-sizing behavior
+WindowState | The minimized/maximized state of the window
+Position | The position of the window
+
+
+## Showing a window
+You can show a window using the Show method:
+```CSharp
+var window = new MyWindow();
+window.Show();
+````
+Windows can be closed using the Close method. This has the same effect as when a user clicks the window's close button:
+
+```CSharp
+window.Close();
+
+// A closed window cannot be shown.
+window.Show();
 ```
 
-## Show a Dialog
+Note that once a window has been closed, it cannot be shown again. If you want to re-show the window then you should use the Hide method:
+```CSharp
+window.Hide();
 
-To show a dialog you create an instance of the dialog and call the `.ShowDialogAsync()` method on it.
-```csharp
-var dialog = new SomeDialogWindow();
-var result = async dialog.ShowDialogAsync<MyResult>();
+// Window can now be shown again later
+window.Show();
 ```
 
-## Close a Dialog
-To close the dialog you write a click handler which calls the Close method, optionally passing a result back to the caller.
+## Show a window as a dialog
+You can show a window as a modal dialog by calling the ShowDialog method. ShowDialog requires an owner window to be passed:
+
 ```csharp
-Close(result);
+// Here we assume this code is executed from our current Window class and "this" object is a Window.
+// Alternatively you can get global MainWindow from Application.ApplicationLifetime casted to IClassicDesktopStyleApplicationLifetime.
+var ownerWindow = this;
+var window = new MyWindow();
+window.ShowDialog(ownerWindow);
 ```
 
-## Dialog Result
-The result passed to .Close() is returned to the caller of ShowDialogAsync method. The result will be of type ResultT.
-
-# MessageBox control
-![image](https://github.com/user-attachments/assets/af91aafc-2c7a-4e32-9738-522663643f4f)
-
-Consolonia implements a DialogWindow called MessageBox which makes it simple to show simple message boxes and get input from the user.
-
-## Show a MessageBox
-To show a message box you instantiate a MessageBox object and call the ShowDialogAsync method. The kind of buttons shown will depend on the mode that is passed in.
+The ShowDialog method will return immediately. If you want to wait for the dialog to be closed, you can await the call:
 
 ```csharp
-var mb = new MessageBox
+var window = new MyWindow();
+await window.ShowDialog(ownerWindow);
+```
+
+Dialogs can return a result by calling the Close method with an object. This result can then be read by the caller of ShowDialog. For example:
+
+```csharp
+public class MyDialog : Window
 {
-    Mode = Mode.YesNoCancel,
-    Title = "Yes/No/Cancel Message box"
-};
-var result = await MessageBox.ShowDialogAsync("Hello World");
-```
-
-## MessageBox DialogMode
-The dialog mode controls the buttons that are shown.
-
-|DialogMode | Description |
-|-----------|-------------|
-| **Ok**    | Shows an OK button |
-| **OkCancel**    | Shows an OK and Cancel button |
-| **YesNo** | Shows a Yes and No button |
-| **YesNoCancel**  | Shows a Yes, No and Cancel button |
-
-## MessageBoxResult
-The result of the message box is of type MessageBoxResult and will be the result of the button clicked.
-
-|DialogBoxResult | Description |
-|-----------|-------------|
-| **Ok**    | OK button was clicked |
-| **Cancel**    | Cancel button was clicked |
-| **Yes** | Yes button was clicked |
-| **No**  | No button was clicked |
-
-
-# IStorage Dialogs
-The Avalonia `IStorage` interface provides a way to interact with various storage mechanisms. In Consolonia it implements them using a DialogWindow providing character based way of letting the user interact with the file system.
-
-The Avalonia `IStorage` interface is accessible on any `Window` component.
-```csharp
-   // via Window
-    IStorageProvider storageProvider = this.StorageProvider;
-```
-If you are a child control you can access the root window via the application lifetime global `Application.Current.ApplicationLifetime`.
-
-```csharp
-if (Application.Current.ApplicationLifetime is IClassicDesktopStyleApplicationLifetime lifetime)
-{
-    IStorageProvider storageProvider = lifetime.MainWindow.StorageProvider;
-```
-
-## .OpenFilePickerAsync()
-![image](https://github.com/user-attachments/assets/b36540ab-ebda-4e1f-9f00-b65f38d32a1f)
-
-The OpenFilePicker gives you the ability to ask the user to select one or more files.
-
-```csharp
-    if (storageProvider.CanOpen)
+    public MyDialog()
     {
-        var files = await storageProvider.OpenFilePickerAsync(new FilePickerOpenOptions
-        {
-            Title = title,
-            AllowMultiple = allowMultiple,
-            SuggestedStartLocation = new SystemStorageFolder(new DirectoryInfo(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments))),
-            FileTypeFilter = new List<FilePickerFileType>
-            {
-                new("All files") { Patterns = ["*"] },
-                new("Text") { Patterns = ["*.txt"] },
-                new("Comma Delimited Files") { Patterns = ["*.csv"] },
-                new("PDF") { Patterns = ["*.pdf"] }
-            }
-        });
-        // files is the selected files.
-        ...
+        InitializeComponent();
+    }
+
+    private void OkButton_Click(object sender, EventArgs e)
+    {
+        Close("OK Clicked!");
+    }
+}
+
+var dialog = new MyDialog();
+
+// The result is a string so call `ShowDialog<string>`.
+var result = await dialog.ShowDialog<string>(ownerWindow);
 ```
-
-## .OpenFolderPickerAsync()
-![image](https://github.com/user-attachments/assets/6ec2c0d2-26ac-4afb-b9ca-f3c5c0858211)
-
-The OpenFolderPickerAsync() method gives you the ability to ask your user to select a folder.
-
-```csharp
-if (storageProvider.CanOpen)
-{
-   var folders = await storageProvider.OpenFolderPickerAsync(new FolderPickerOpenOptions
-                    {
-                        Title = title,
-                        SuggestedStartLocation = new SystemStorageFolder(
-                            new DirectoryInfo(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments))),
-                        AllowMultiple = allowMultiple
-                    });
-   ...
-```
-
-
-## .SaveFilePickerAsync()
-![image](https://github.com/user-attachments/assets/6b18145a-19eb-4cd2-9735-9330134d6183)
-
-The .SaveFilePickerAsync() method gives you the ability ask the user to select the name and location to save a file.
-
-```csharp
-  if (storageProvider.CanSave)
-  {
-      IStorageFile file = await storageProvider.SaveFilePickerAsync(new FilePickerSaveOptions
-      {
-          Title = "Save File",
-          SuggestedStartLocation =
-              new SystemStorageFolder(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments)),
-          DefaultExtension = "txt",
-          SuggestedFileName = "NewFile.txt",
-          FileTypeChoices = new List<FilePickerFileType>
-          {
-              new("Text") { Patterns = ["*.txt"] },
-              new("Comma Delimited Files") { Patterns = ["*.csv"] },
-              new("PDF") { Patterns = ["*.pdf"] }
-          }
-      });
-```
-
-
