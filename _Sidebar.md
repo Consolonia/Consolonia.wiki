@@ -2,7 +2,7 @@
 * [Architecture](/jinek/Consolonia/wiki/Architecture)
 * [Quick Start](/jinek/Consolonia/wiki/QuickStart)
 * [Application](/jinek/Consolonia/wiki/Application)
-* [Dialogs](/jinek/Consolonia/wiki/Dialogs)
+* [Windows & Dialogs](/jinek/Consolonia/wiki/Windows)
 * [Controls](/jinek/Consolonia/wiki/Controls)
 * [Themes](/jinek/Consolonia/wiki/Themes)
 * [Unit Tests](/jinek/Consolonia/wiki/Unit-Testing)
