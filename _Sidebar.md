@@ -6,6 +6,7 @@
 * [Windows & Dialogs](/jinek/Consolonia/wiki/Windows)
 * [Themes](/jinek/Consolonia/wiki/Themes)
 * [Unit Tests](/jinek/Consolonia/wiki/Unit-Testing)
+* [OnPlatform](/jinek/Consolonia/wiki/OnPlatform)
 * [Multiple Platforms](/jinek/Consolonia/wiki/Multiple-Platforms)
 * [Packages](/jinek/Consolonia/wiki/Packages)
 * [Tools](/jinek/Consolonia/wiki/Tools)
