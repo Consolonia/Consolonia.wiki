@@ -6,7 +6,7 @@
 * [Windows & Dialogs](/jinek/Consolonia/wiki/Windows)
 * [Themes](/jinek/Consolonia/wiki/Themes)
 * [Unit Tests](/jinek/Consolonia/wiki/Unit-Testing)
-* [Platform Specific Code](/jinek/Consolonia/wiki/Pl)
+* [Platform Specific Code](/jinek/Consolonia/wiki/platform%20specific%20code)
 * [Multiple Platform Projects](/jinek/Consolonia/wiki/Multiple-Platforms)
 * [Packages](/jinek/Consolonia/wiki/Packages)
 * [Tools](/jinek/Consolonia/wiki/Tools)
