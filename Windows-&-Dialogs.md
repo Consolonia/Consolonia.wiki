@@ -15,7 +15,7 @@ Icon | The window icon (as normal Content not an IIcon)
 SizeToContent | Describes the window's auto-sizing behavior
 WindowState | The minimized/maximized state of the window
 Position | The position of the window
-
+AnimateWindow | (default:true) this allows you to disable the theme animation for moving/resizing windows
 
 ## Showing a window
 You can show a window using the Show method:
@@ -78,4 +78,44 @@ var dialog = new MyDialog();
 
 // The result is a string so call `ShowDialog<string>`.
 var result = await dialog.ShowDialog<string>(ownerWindow);
+```
+
+
+# MessageBox
+Consolonia also implements a MessageBox since you can't use an off the shelf one that is expecting it to be based on Avalonia's Window class.
+
+## Using it via a simple function.
+You can invoke it using a static ShowDialog function like this:
+```csharp
+var result = await MessageBox.ShowDialog(this, "A sample Message box", "Do you want to?", MessageBoxStyle.YesNoCancel);
+switch(result)
+{
+    case MessageBoxResult.Yes: 
+...
+```
+
+## Invoking a complex message box
+Or you can fully control each button and the content like this:
+```CSharp
+  var mb = new MessageBox
+  {
+      MessageBoxStyle = MessageBoxStyle.YesNoCancel,
+      Title = "Custom OK content Message box",
+      Message = new TextBlock
+      {
+          Text = " Message",
+          Foreground = Brushes.Purple
+      },
+      Yes = new TextBlock
+      {
+          Text = "😁 Yes",
+          Foreground = Brushes.Lime
+      },
+      No = new TextBlock
+      {
+          Text = "😒 No",
+          Foreground = Brushes.Red
+      },
+  };
+  MessageBoxResult result = await mb.ShowDialog(this);
 ```
