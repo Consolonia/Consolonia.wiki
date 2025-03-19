@@ -1,4 +1,5 @@
 Console apps don't have support for overlapping resizable windows, but Consolonia does. 
+![windowing](https://github.com/user-attachments/assets/882433f1-9318-44d2-8927-51e170960c35)
 
 # Window control
 We can't use the **Avalonia Windows** control straight up because it expects to have a native window system underneath it.
