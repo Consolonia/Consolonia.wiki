@@ -3,7 +3,7 @@
 * [Quick Start](/jinek/Consolonia/wiki/QuickStart)
 * [Application](/jinek/Consolonia/wiki/Application)
 * [Controls](/jinek/Consolonia/wiki/Controls)
-* [Windows & Dialogs](/jinek/Consolonia/wiki/Windows)
+* [Windows & Dialogs](/jinek/Consolonia/wiki/Windows-&-Dialogs)
 * [Themes](/jinek/Consolonia/wiki/Themes)
 * [Unit Tests](/jinek/Consolonia/wiki/Unit-Testing)
 * [Platform Specific Code](/jinek/Consolonia/wiki/platform%20specific%20code)
