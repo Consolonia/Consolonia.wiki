@@ -1,6 +1,6 @@
 * [Home](/jinek/Consolonia/wiki)
-* [Architecture](/jinek/Consolonia/wiki/Architecture)
 * [Quick Start](/jinek/Consolonia/wiki/QuickStart)
+* [Architecture](/jinek/Consolonia/wiki/Architecture)
 * [Application](/jinek/Consolonia/wiki/Application)
 * [Controls](/jinek/Consolonia/wiki/Controls)
 * [Windows & Dialogs](/jinek/Consolonia/wiki/Windows-&-Dialogs)
