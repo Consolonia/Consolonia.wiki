@@ -1,4 +1,5 @@
-# Playing with gallery of controls
+# Exploring the gallery of controls
+![image](https://github.com/user-attachments/assets/b80e3e4f-d430-4eb3-a230-f80a3a168c43)
 
 To try it out install the Consolonia.Gallery tool from nuget:
 ```
@@ -16,7 +17,9 @@ dotnet tool uninstall -g Consolonia.Gallery
 ```
 
 
-# Creating a project from templates
+# Creating a project from the template
+![image](https://github.com/user-attachments/assets/5f38c325-d870-4f2f-923b-8c12906702c3)
+
 
 The quickest way to get started is to install the dotnet template and create a project using the template:
 ```
