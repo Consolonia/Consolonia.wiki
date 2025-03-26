@@ -2,7 +2,7 @@
 
 Consolonia is a port of [AvaloniaUI](https://avaloniaui.net/) for building console TUI's using XAML.
 
-![image](https://github.com/user-attachments/assets/23ec2d6e-d671-499a-b652-f1150cee572d)
+![quickTour](https://github.com/user-attachments/assets/cf40c5e9-9315-48ce-a91a-e56dafb83801)
 
 All Avalonia concepts are supported:
 * DataBinding/Converters/View models
