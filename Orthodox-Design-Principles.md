@@ -4,6 +4,7 @@ Text is always legible, always primary. Visuals are optional.
 ---
 
 ## 1. Preserve the _input rhythm_  
+Prefer synchronous ops for fast transitions, even with I/O — don’t break the rhythm.
 Let layout evolve, but never hijack ongoing input.  
 If an input disappears, leave a void or disable it — don’t replace it with something else.  
 Change input semantics only through explicit user interaction.  
@@ -11,7 +12,6 @@ Avoid rebinding keys or stealing gestures.
 Maintain selection across re-sorting and filtering.  
 If layout must re-arrange, block the screen — use splash, loader, or disable the input.  
 Repeat UI patterns across screens — consistency beats surprise.  
-Prefer synchronous ops for fast transitions, even with I/O — don’t break the rhythm.
 
 <details>
 <summary>More on input rhythm</summary>
