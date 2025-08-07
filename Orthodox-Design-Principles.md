@@ -4,7 +4,7 @@ Text is always legible, always primary. Visuals are optional.
 ---
 
 ## 1. Preserve the _input rhythm_  
-Prefer synchronous ops for fast transitions, even with I/O — don’t break the rhythm.
+Prefer synchronous ops for fast transitions, even with I/O — don’t break the rhythm.  
 Let layout evolve, but never hijack ongoing input.  
 If an input disappears, leave a void or disable it — don’t replace it with something else.  
 Change input semantics only through explicit user interaction.  
