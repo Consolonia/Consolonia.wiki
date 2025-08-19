@@ -59,7 +59,7 @@
 | TransistionContentControl | ✅      |              |
 | TreeView                  | ✅     |              |
 | ViewBox                   | ✅       |              |
-| Window | ❌       | not applicable, it's singleview |
+| Window | ✅       | |
 | WrapPanel | ✅       |              |
 
 ✅ = Works
