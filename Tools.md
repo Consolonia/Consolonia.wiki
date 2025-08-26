@@ -5,7 +5,7 @@ The dotnet new templates for consolonia make it so that you can create a consolo
 
 To install the templates:
 
-```dotnet new install Consolonia.Templates```
+```dotnet new install Consolonia.Templates --prerelease```
 
 To create a project in a folder:
 
@@ -20,7 +20,7 @@ The PreviewHost is a tool which enables a live preview of a consolonia axaml fil
 ## Installation
 To install the tool, you can use the following command:
 ```
-dotnet tool install -g Consolonia.PreviewHost
+dotnet tool install -g Consolonia.PreviewHost --prerelease
 ```
 
 ## Usage
