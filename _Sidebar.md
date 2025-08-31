@@ -5,6 +5,7 @@
 * [Controls](/jinek/Consolonia/wiki/Controls)
 * [Consolonia Controls](/jinek/Consolonia/wiki/Consolonia-Controls)
 * [Windows & Dialogs](/jinek/Consolonia/wiki/Windows-&-Dialogs)
+* [Avalonia Edit](/jinek/Consolonia/wiki/Avalonia-Edit)
 * [Themes](/jinek/Consolonia/wiki/Themes)
 * [Unit Tests](/jinek/Consolonia/wiki/Unit-Testing)
 * [Platform Specific Code](/jinek/Consolonia/wiki/platform%20specific%20code)
