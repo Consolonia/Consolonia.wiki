@@ -1,11 +1,32 @@
+
+<img width="1109" height="637" alt="image" src="https://github.com/user-attachments/assets/7eea444d-c913-4474-9263-14ad1ce57374" />
+
 Avalonia Edit is a fantastic Avalonia text editor and it works in Consolonia too!
 
 If you follow the instructions to use AvaloniaEdit there a couple of things you need to do afterwards.
 
-Consolonia is using either Modern or TurboVision themes. AvaloniaEdit is comes out of the box with either Simple or Fluent theme definitions.
+Here's an example of embedding AvaloniaEdit into your page
+```xaml
+ <AvalonEdit:TextEditor Name="Editor" Grid.Row="2"
+                        FontFamily="Cascadia Code,Consolas,Menlo,Monospace"
+                        ShowLineNumbers="True"
+                        HorizontalScrollBarVisibility="Visible"
+                        VerticalScrollBarVisibility="Visible"
+                        Background="Transparent">
+     <AvalonEdit:TextEditor.Options>
+         <AvalonEdit:TextEditorOptions 
+              AllowToggleOverstrikeMode = "true"
+              EnableTextDragDrop = "true"
+              EnableRectangularSelection = "False"
+              ShowBoxForControlCharacters = "true"
+              EnableVirtualSpace="False"
+              HighlightCurrentLine = "true"/>
+     </AvalonEdit:TextEditor.Options>
+```
 
-## Define styles
-create a style file called **AvaloniaEdit.Consolonia.Theme.axaml**
+
+## Define Consolonia Theme stylesheet
+Create a style file called **AvaloniaEdit.Consolonia.Theme.axaml**
 
 This file maps the resources AvaloniaEdit is looking for to the resources in Consolonia Themes.
 ```xaml
@@ -81,4 +102,19 @@ Update your app.axaml to refer to it, replacing the AvaloniaEdit style
 
     <console:ModernTheme />
     <StyleInclude Source="avares:/AvaloniaEdit.Consolonia.Theme.axaml" />
+```
+
+## Update ApplyThemeColorsToEditor()
+The sample code shows how to apply TextMate color schemes to the editor in the ApplyThemeColorsToEditor()
+by changing the CurrentLineBorder and SelectionBorder properties.
+
+When you use that default code it looks super ugly so you should make sure to turn off **CurrentLineBorder**, **SelectionBorder **and **SelectionCornerRadius** properties at the end of ApplyTemeColorsToEditor()
+
+```cs
+            // make border around selection for current line and selection text
+            var transparentBorder = new Pen(Brushes.Transparent, thickness: 0);
+            _textEditor.TextArea.TextView.CurrentLineBorder = transparentBorder;
+            _textEditor.TextArea.SelectionBorder = transparentBorder;
+            _textEditor.TextArea.SelectionCornerRadius = 0;
+        }
 ```
