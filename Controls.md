@@ -1,4 +1,4 @@
-# Current controls status
+# Avalonia controls
 
 | Control Name              | Status | Notes        |
 | ------------------------- | ------ | ------------ |
@@ -83,3 +83,9 @@
 ✅ = Works
 ❌ = Not Implemented/needs template
 ❔= Not certain
+
+# 3rd Party Controls
+| Control Name              | Status | Notes        |
+| ------------------------- | ------ | ------------ |
+| AvaloniaEdit  | ✅ | | 
+
