@@ -2,7 +2,6 @@ Consolonia provides some new controls which are useful for console applications
 
 # LineBrush 
 
-## LineBrush
 Consolonia draws lines via unicode box drawing characters. The default LineBrush uses single-line line style, but you can control the way it draws the lines by defining LineBrush explicitely.  
 
 ![image](https://github.com/user-attachments/assets/2043dcc8-d9a0-4177-a4df-479f32b83630)
