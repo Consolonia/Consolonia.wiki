@@ -1,7 +1,7 @@
 
 <img width="1109" height="637" alt="image" src="https://github.com/user-attachments/assets/7eea444d-c913-4474-9263-14ad1ce57374" />
 
-Avalonia Edit is a fantastic Avalonia text editor and it works in Consolonia too!
+Avalonia Edit is a fantastic text editor and works on Consolonia!
 
 If you follow the instructions to use AvaloniaEdit there a couple of things you need to do afterwards.
 
