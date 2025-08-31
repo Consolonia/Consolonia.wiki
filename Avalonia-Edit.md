@@ -108,7 +108,8 @@ Update your app.axaml to refer to it, replacing the AvaloniaEdit style
 The sample code shows how to apply TextMate color schemes to the editor in the ApplyThemeColorsToEditor()
 by changing the CurrentLineBorder and SelectionBorder properties.
 
-When you use that default code it looks super ugly so you should make sure to turn off **CurrentLineBorder**, **SelectionBorder **and **SelectionCornerRadius** properties at the end of ApplyTemeColorsToEditor()
+When you use that default code it looks super ugly so you should make sure to turn off **CurrentLineBorder**, 
+**SelectionBorder** and **SelectionCornerRadius** properties at the end of ApplyTemeColorsToEditor()
 
 ```cs
             // make border around selection for current line and selection text
