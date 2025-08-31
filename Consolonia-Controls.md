@@ -59,11 +59,32 @@ The Symbols control gives you the ability to render a character, or fill the con
 | Text| The character to render|
 | Foreground | The color to render the character in|
 | Fill | boolean to fill the container with the character |
+
 ```xaml
    <console:SymbolsControl Text="x" Fill="true" Foreground="Blue"/>
 ```
 
-
-# BorderPanel
-
 # CaretControl
+Consolonia maintains a caret to represent focus. The CaretControl is used to mark in a template where the caret should be shown when defining templates for controls that have the focus.
+
+| Properties| Description
+|---|---|
+| IsCaretShown | Show/Hide the caret |
+| CaretStyle | The style of the caret to render |
+| CaretMargin | The margin for the caret |
+
+The caret styles are:
+| Style | Description|
+|---|---|
+| None | No caret|
+| BlinkingBar | vertical bar blinking|
+| SteadyBar | Vertical bar|
+| BlinkingBlock | Block blinking|
+| SteadyBlock | Block not changing|
+| BlinkingUnderling | Underline blinking |
+| SteadyUnderline | Underline not changing|
+
+```xaml
+ <console:CaretControl CaretStyle="BlinkingUnderline"/>
+
+``
