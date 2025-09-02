@@ -11,6 +11,27 @@ To create a project in a folder:
 
 ```dotnet new consolonia.app```
 
+# Xaml Playground
+The Avalonia Playground app has been ported to consolonia allowing you to play with consolonia markup.
+<img width="1541" height="695" alt="image" src="https://github.com/user-attachments/assets/d6903549-a798-43c9-a121-61cd27de8c95" />
+## Installation
+This is a dotnet tool which you can install using the following command:
+```bash
+dotnet tool install -g XamlPlayground.Console
+```
+You can then run the tool using:
+```bash
+xamlplayground
+```
+
+To uninstall the tool, use:
+```bash
+dotnet tool uninstall -g XamlPlayground.Console
+```
+
+## Resources
+
+* [GitHub source code repository.](https://github.com/tomlm/XamlPlayground.Console)
 
 # Consolonia.PreviewHost
 The PreviewHost is a tool which enables a live preview of a consolonia axaml file, or a consolonia project. 
