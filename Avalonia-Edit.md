@@ -42,6 +42,7 @@ This file maps the resources AvaloniaEdit is looking for to the resources in Con
             <Thickness x:Key="CompletionToolTipBorderThickness">0</Thickness>
             <ResourceDictionary.ThemeDictionaries>
                 <ResourceDictionary x:Key="Default">
+                    <!-- bind avalonia edit resources to Consolonia theme values -->
                     <DynamicResource x:Key="CompletionToolTipBackground" ResourceKey="ThemeAlternativeBackgroundBrush" />
                     <DynamicResource x:Key="CompletionToolTipForeground" ResourceKey="ThemeForegroundBrush" />
                     <DynamicResource x:Key="CompletionToolTipBorderBrush" ResourceKey="ThemeBorderBrush" />
