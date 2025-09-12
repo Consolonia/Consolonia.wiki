@@ -1,5 +1,4 @@
 
-# AvaloniaEdit on Consolonia
 Avalonia Edit is a fantastic text editor and works on Consolonia!
 
 ![avalonia editor](https://raw.githubusercontent.com/tomlm/ConsoloniaContent/main/AvaloniaEdit.gif)
