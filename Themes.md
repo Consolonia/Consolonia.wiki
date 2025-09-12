@@ -1,4 +1,6 @@
-The `Consolonia.Themes` package defines a theme which has control styles that work with the pixel = character constraint. 
+Consolonia has a variety of themes available which allow you to style your console application.
+
+![themes](https://raw.githubusercontent.com/tomlm/ConsoloniaContent/main/Themes.gif)
 
 # Consolonia.Themes
 This package provides themes when creating console apps using [Consolonia](https://github.com/jinek/consolonia).
