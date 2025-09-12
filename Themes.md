@@ -8,8 +8,8 @@ This package provides themes when creating console apps using [Consolonia](https
 
 
 This package contains the following Consolonia Themes:
-* **ModernTheme** - Modern  theme
-* **TurboVisionTheme** - TurboVision theme
+* **ModernTheme** - Modern theme with tight edge boundaries
+* **TurboVisionTheme** - TurboVision theme inspired by classic TurboPascal window style.
 * **TurboVisionCompatibleTheme** - TurboVision theme identical to TurboVisionDark
 * **TurboVisionGrayTheme** - TurboVision theme identical to TurboVisionDark
 * **TurboVisionElegantTheme** - TurboVision theme identical to TurboVisionDark
