@@ -4,7 +4,7 @@ Avalonia Edit is a fantastic text editor and works on Consolonia!
 ![avalonia editor](https://raw.githubusercontent.com/tomlm/ConsoloniaContent/main/AvaloniaEdit.gif)
 
 # Usage
-The Consolonia.AvaloniaEdit package contains theme resources for using **AvaloniaEdit** in [Consolonia](https://github.com/jinek/consolonia) 
+The **Consolonia.AvaloniaEdit** package contains theme resources for using **AvaloniaEdit** in [Consolonia](https://github.com/jinek/consolonia) 
 applications.
 
 To enable AvaloniaEdit in your application:
