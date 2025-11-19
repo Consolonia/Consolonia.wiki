@@ -8,7 +8,7 @@ To do that you
 Define an application xaml file
 ```xaml
 <Application xmlns="https://github.com/avaloniaui"
-             xmlns:console="https://github.com/jinek/consolonia"
+             xmlns:console="https://github.com/consolonia"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              x:Class="ConsoloniaAppTemplate.App"
              RequestedThemeVariant="Default">
