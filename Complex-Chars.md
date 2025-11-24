@@ -75,7 +75,7 @@ Questions:
 * Is it ok to show the old cell[2] when cell[1] is changed?
 
 Current: 
-* If we want cell[2] to be updated we need to expand the dirtyRect by 1 to the right to make sure the cell[2] is updated.
+* we expand the dirtyRect by 1 to the right to make sure the cell[2] is updated.
 
 ## Scenario 3 - Normal overwrites end of Wide
 In this case a normal char overwrites the end of a wide char. 
@@ -96,7 +96,7 @@ Current:
 * I think we would draw cell[2] which on some terminals would make the 😊 disappear.
 
 Proposal:
-* I think we should not draw cell[2] if the previous cell is wide char.
+* I think we should not draw cell[2] if the previous cell is wide char. 
 
 ## Scenario 4 - Wide overlaps Start of Wide
 In this case a Wide char overlaps the Start of a wide char. 
@@ -113,9 +113,9 @@ Questions:
 * What do we do with cell[1]? 
 * What do we do with cell[2]?
 
-Proposal:
-output=>🏳️‍🌈nn
+Proposal: output should be 🏳️‍🌈nn
 * This would mean that if the start of a widechar is overlapped, the end of the widechar becomes visible.
+* We would need to expand dirty rect 
 
 ## Scenario 5 - Wide overwrites Start of Wide
 In this case a Wide char overwrites the Start of a wide char. 
@@ -127,10 +127,6 @@ In this case a Wide char overwrites the Start of a wide char.
 |after |n|🏳️‍🌈||n|n| 
 
 output=>n🏳️‍🌈n
-
-This one is easy.
-Proposal:
-* no change needed.
 
 ## Scenario 6 - Wide overlaps end of Wide
 In this case a Wide char overlaps the end cell of a wide char. 
@@ -145,16 +141,9 @@ output=>AMBIGIOUS
 
 Question:
 * What do we show for cell[1]? 
+
 Current:
 * We don't handle this.
+
 Proposal:
-* When drawing 
-
-
-
-
-
-
-
-
-
+* ????
