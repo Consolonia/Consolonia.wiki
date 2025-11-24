@@ -52,15 +52,13 @@ This is a wide char written over on top of normal characters
 |------|-|-|-|-|
 |before|n|n|n|n|
 |delta | |😊| | |
-|after |n|😊|e|n| 
+|after |n|😊|n|n| 
 
 output=>n😊n
 
-Questions: 
-* What do we put into the overlapped cell?
 Current: 
 * We don't modify cell [2] but we invalidate the cache for cell[2].
-
+* We advance by width of wide char which skips cell[2]
 
 ## Scenario 2 - Normal overwrites start of Wide
 In this case a normal char overwrites the start of a wide char. 
@@ -139,14 +137,17 @@ In this case a Wide char overlaps the end cell of a wide char.
 |      |0|1|2|3|
 |------|-|-|-|-|
 |before|n|😊|n|n|
-|delta | |🏳️‍🌈| | |
-|after |n|🏳️‍🌈||n|n| 
+|delta | | |🏳️‍🌈| |
+|after |n|😊|🏳️‍🌈|n| 
 
-output=>n🏳️‍🌈n
+output=>AMBIGIOUS
 
-This one is easy.
+Question:
+* What do we show for cell[1]? 
+Current:
+* We don't handle this.
 Proposal:
-* no change needed.
+* When drawing 
 
 
 
