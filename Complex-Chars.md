@@ -98,7 +98,7 @@ Current:
 * I think we would draw cell[2] which on some terminals would make the 😊 disappear.
 
 Proposal:
-* I think we should not draw cell[2] if the previous cell is wide char. This basically would make the write of N "not visible" until the wide char 😊  is removed.
+* I think we should not draw cell[2] if the previous cell is wide char. This basically would make the write of N "not visible" until the wide char 😊  is removed. 
 
 ## Scenario 4 - Wide overlaps Start of Wide
 In this case a Wide char overlaps the Start of a wide char. 
@@ -116,8 +116,9 @@ Questions:
 * What do we do with cell[2]?
 
 Proposal: output should be 🏳️‍🌈nn
-* This would mean that if the start of a widechar is overlapped, the end of the widechar becomes visible.
-* We would need to expand dirty rect by 2 to the right
+* This would mean that if the start of a widechar is overlapped, the end of the widechar becomes visible. 
+* This also would mean that if the previous widechar is replaced with normal char the clobbered wide char would come back. It that OK?
+* When rendering a wide char we need to make sure that the dirty rect is expanded by 2 to the right, even if it's not outside of clipping.
 
 ## Scenario 5 - Wide overwrites Start of Wide
 In this case a Wide char overwrites the Start of a wide char. 
