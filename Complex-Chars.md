@@ -73,6 +73,7 @@ output=>nNnn
 
 Questions: 
 * Is it ok to show the old cell[2] when cell[1] is changed?
+
 Current: 
 * If we want cell[2] to be updated we need to expand the dirtyRect by 1 to the right to make sure the cell[2] is updated.
 
