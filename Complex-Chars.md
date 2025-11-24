@@ -26,10 +26,10 @@ There are a bunch of scenarios which are hard to keep in your head, so I'm creat
 To describe these in a consistent way I'm adopting the following nomenclature.
 
 There are classes of Symbols represented by letters:
-* 😊 => Wide/Complex symbol
-* n => Narrow/normal symbol
-* s => Space symbol
-* e => Empty symbol
+* 😊/🏳️‍🌈 => Wide/Complex symbol
+* n/N => Narrow/normal symbol
+* s/S => Space symbol
+* e/E => Empty symbol
 * ? => Ambiguous symbol
 If I need to talk about 2 chars of the same type I will use case to distinguish them.
 
@@ -61,7 +61,8 @@ Questions:
 Current: 
 * We don't modify cell [2] but we invalidate the cache for cell[2].
 
-## Scenario2 - Normal overwrites start of Wide
+
+## Scenario 2 - Normal overwrites start of Wide
 In this case a normal char overwrites the start of a wide char. 
 
 |      |0|1|2|3|
@@ -76,4 +77,82 @@ Questions:
 * Is it ok to show the old cell[2] when cell[1] is changed?
 Current: 
 * If we want cell[2] to be updated we need to expand the dirtyRect by 1 to the right to make sure the cell[2] is updated.
+
+## Scenario 3 - Normal overwrites end of Wide
+In this case a normal char overwrites the end of a wide char. 
+
+|      |0|1|2|3|
+|------|-|-|-|-|
+|before|n|😊|n|n|
+|delta | | |N| |
+|after |n|😊|N|n| 
+
+output=>n😊n
+
+Questions: 
+* Do we keep cell[2] "hidden"? Currently we would invalidate cell[2] which would cause it display, particularly if cell[1] is clipped.
+* I think we have a bug, if we have dirty rect on the boundary of hidden cell it probably would draw over the 😊 symbol.
+
+Current: 
+* I think we would draw cell[2] which on some terminals would make the 😊 disappear.
+
+Proposal:
+* I think we should not draw cell[2] if the previous cell is wide char.
+
+## Scenario 4 - Wide overlaps Start of Wide
+In this case a Wide char overlaps the Start of a wide char. 
+
+|      |0|1|2|3|
+|------|-|-|-|-|
+|before|n|😊|n|n|
+|delta |🏳️‍🌈| | | |
+|after |🏳️‍🌈|?|?|n| 
+
+output=>UNDEFINED
+
+Questions: 
+* What do we do with cell[1]? 
+* What do we do with cell[2]?
+
+Proposal:
+output=>🏳️‍🌈nn
+* This would mean that if the start of a widechar is overlapped, the end of the widechar becomes visible.
+
+## Scenario 5 - Wide overwrites Start of Wide
+In this case a Wide char overwrites the Start of a wide char. 
+
+|      |0|1|2|3|
+|------|-|-|-|-|
+|before|n|😊|n|n|
+|delta | |🏳️‍🌈| | |
+|after |n|🏳️‍🌈||n|n| 
+
+output=>n🏳️‍🌈n
+
+This one is easy.
+Proposal:
+* no change needed.
+
+## Scenario 6 - Wide overlaps end of Wide
+In this case a Wide char overlaps the end cell of a wide char. 
+
+|      |0|1|2|3|
+|------|-|-|-|-|
+|before|n|😊|n|n|
+|delta | |🏳️‍🌈| | |
+|after |n|🏳️‍🌈||n|n| 
+
+output=>n🏳️‍🌈n
+
+This one is easy.
+Proposal:
+* no change needed.
+
+
+
+
+
+
+
+
 
