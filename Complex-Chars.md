@@ -91,14 +91,14 @@ In this case a normal char overwrites the end of a wide char.
 output=>n😊n
 
 Questions: 
-* Do we keep cell[2] "hidden"? Currently we would invalidate cell[2] which would cause it display, particularly if cell[1] is clipped.
-* I think we have a bug, if we have dirty rect on the boundary of hidden cell it probably would draw over the 😊 symbol.
+* Do we keep cell[2] "hidden"? Or do we clobber the wide symbol in cell[2]?
+* What about clipping? if we have dirty rect on the boundary of hidden cell it probably would draw over the 😊 symbol.
 
 Current: 
 * I think we would draw cell[2] which on some terminals would make the 😊 disappear.
 
 Proposal:
-* I think we should not draw cell[2] if the previous cell is wide char. 
+* I think we should not draw cell[2] if the previous cell is wide char. This basically would make the write of N "not visible" until the wide char 😊  is removed.
 
 ## Scenario 4 - Wide overlaps Start of Wide
 In this case a Wide char overlaps the Start of a wide char. 
@@ -117,7 +117,7 @@ Questions:
 
 Proposal: output should be 🏳️‍🌈nn
 * This would mean that if the start of a widechar is overlapped, the end of the widechar becomes visible.
-* We would need to expand dirty rect 
+* We would need to expand dirty rect by 2 to the right
 
 ## Scenario 5 - Wide overwrites Start of Wide
 In this case a Wide char overwrites the Start of a wide char. 
@@ -129,6 +129,8 @@ In this case a Wide char overwrites the Start of a wide char.
 |after |n|🏳️‍🌈||n|n| 
 
 output=>n🏳️‍🌈n
+
+I think this scenario works out of the box and doesn't require any new changes.
 
 ## Scenario 6 - Wide overlaps end of Wide
 In this case a Wide char overlaps the end cell of a wide char. 
@@ -145,7 +147,7 @@ Question:
 * What do we show for cell[1]? 
 
 Current:
-* We don't handle this.
+* We don't handle this scenario at all.
 
 Proposal:
-* ????
+* ?? Open to suggestions ??
