@@ -40,7 +40,9 @@ If I need to talk about 2 chars of the same type I will use case to distinguish 
 To talk about each scenario I'm going to use the following chart. Read it as
 Buffer + change = Buffer and Output.
 
+## Scenario 0 - normal over normal.
 This represents changing cell[1] from n to N.
+
 |      |0|1|2|3|
 |------|-|-|-|-|
 |before|n|n|n|n|
@@ -48,6 +50,7 @@ This represents changing cell[1] from n to N.
 |after |n|N|n|n| 
 
 output=>nNnn
+
 
 ## Scenario 1 - Wide over normal
 This is a wide char written over on top of normal characters
