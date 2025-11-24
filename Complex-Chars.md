@@ -1,12 +1,12 @@
 # Complex chars are complex
 
 ## Issue 1: Symbol widths are inconsistent on terminal rendering 
-* Some symbols (in particular Emojis) get rendered as wide chars
-* Some symbols are ambiguous on width.
-* Terminals are inconsistent with the layout, sometimes they advance the cursor 2 spaces when rendering, sometimes 1
+* Some symbols (in particular Emojis) get rendered as wide chars and some as narrow chars.
+* Some symbols in the spec are ambiguous on width
+* Terminals are inconsistent with width, sometimes they advance the cursor 2 spaces when rendering, sometimes 1 
 
 ## Issue 2: Composite unicode codepoint glyphs are not supported by all terminals
-Unicode supports complex unicode glyphs which are made up of multiple unicode symbols that are connected to create new symbols.
+Unicode supports complex composite glyphs which are made up of multiple unicode codepoints that are connected to create new symbols.
 
 For example:
 👨👩👧👦 => 1f468,1f469,1f467,1f466 => 👨‍👩‍👧‍👦
@@ -14,14 +14,13 @@ For example:
 or 
 🏳️🌈=> 1f3f3,fe0f,1f308  => 🏳️‍🌈 
 
-> NOTE: When we have composite unicode sequences and the terminal doesn't support it we select the first rune. That's because my belief is that when someone is authoring using one of these symbols they are expecting it to be a single symbol, not turn into multiple. So 👨👩👧👦  => 👨 and 🏳️🌈= > 🏳️ on systems that don't support Emoji.
-
-# Scenarios
-The primary issue behind both of these is **How do we represent a symbol which takes up 2 cells**?
-For simplicity sake, I'm going to call it wide chars versus narrow Chars.
 
 When we are doing the SupportsEmoji test at start up we are writing out a complex glyph and measuring to sniff out whether the terminal supports complex composite symbols.
 
+> NOTE: When we have composite unicode sequences and the terminal doesn't support it we select the first rune. That's because my belief is that when someone is authoring using one of these symbols they are expecting it to be a single symbol, not turn into multiple. So 👨👩👧👦  => 👨 and 🏳️🌈= > 🏳️ on systems that don't support Emoji.
+
+# Scenarios
+The primary issue driving this complexity is **How do we represent a symbol which takes up 2 cells**? and **how do we make terminal output consistent?**
 There are a bunch of scenarios which are hard to keep in your head, so I'm creating this document to track all of the scenarios.
 
 ## Notation notes
