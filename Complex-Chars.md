@@ -150,5 +150,11 @@ Question:
 Current:
 * We don't handle this scenario at all.
 
-Proposal:
-* ?? Open to suggestions ??
+Proposal: 
+Output should be n😊n (aka, start of w2 is skipped, so image is effective dropped until W1 is replaced with a narrow char. Not ideal, but?)
+* If we follow the rules we have so far, then we would write the symbol into the cell, and expand the dirtyrect to the left by 1 because it could be an overlap. This would cause the previous wide char to be rendered, skipping the 2nd wide char. I think this is OK.
+
+
+
+
+
