@@ -18,18 +18,24 @@ The primary issue behind both of these is **How do we represent a symbol which t
 For simplicity sake, I'm going to call it WideChars versus NarrowChars.
 
 These changes represent classes of Symbols:
-* Wide Char => w
-* Narrow Char => n
-* Space char => s
-* Empty char => e
-* Ambiguous char => ?
+* w => Wide symbol
+* n => Narrow/normal symbol
+* s => Space symbol
+* e => Empty symbol
+* ? => Ambiguous symbol
+If I need to talk about 2 chars of the same type I will use case to distinguish them.
 
 To talk about each scenario I'm going to use the following chart. Read it as
 Buffer + change = Buffer and Output.
 
+This represents changing cell[1] from n to N.
 |      |0|1|2|3|
 |------|-|-|-|-|
-|buffer|n|n|n|n|
-|change| |w| | |
-|buffer|n|w|n|n| 
-|output|n|w| |n|
+|before|n|n|n|n|
+|+| |N| | |
+|after |n|N|n|n| 
+
+output=>nNnn
+
+
+
