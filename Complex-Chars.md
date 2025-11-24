@@ -105,6 +105,7 @@ Current:
 
 Proposal:
 * I think we should not draw cell[2] if the previous cell is wide char. This basically would make the write of N "not visible" until the wide char 😊  is removed. 
+* We need to expand dirty rect to cover previous cell.
 
 ## Scenario 4 - Wide overlaps Start of Wide
 In this case a Wide char overlaps the Start of a wide char. 
