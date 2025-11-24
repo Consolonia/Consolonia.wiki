@@ -35,6 +35,7 @@ There are classes of Symbols represented by letters:
 * s/S => Space symbol
 * e/E => Empty symbol
 * ? => Ambiguous symbol
+* () => hidden symbol because it would be skipped by wide symbol before it.
 If I need to talk about 2 chars of the same type I will use case to distinguish them.
 
 To talk about each scenario I'm going to use the following chart. Read it as
@@ -59,7 +60,7 @@ This is a wide char written over on top of normal characters
 |------|-|-|-|-|
 |before|n|n|n|n|
 |delta | |😊| | |
-|after |n|😊|n|n| 
+|after |n|😊|(n)|n| 
 
 output=>n😊n
 
@@ -72,7 +73,7 @@ In this case a normal char overwrites the start of a wide char.
 
 |      |0|1|2|3|
 |------|-|-|-|-|
-|before|n|😊|n|n|
+|before|n|😊|(n)|n|
 |delta | |N| | |
 |after |n|N|n|n| 
 
@@ -91,7 +92,7 @@ In this case a normal char overwrites the end of a wide char.
 |------|-|-|-|-|
 |before|n|😊|n|n|
 |delta | | |N| |
-|after |n|😊|N|n| 
+|after |n|😊|(N)|n| 
 
 output=>n😊n
 
@@ -121,6 +122,11 @@ Questions:
 * What do we do with cell[2]?
 
 Proposal: output should be 🏳️‍🌈nn
+|      |0|1|2|3|
+|------|-|-|-|-|
+|before|n|😊|(n)|n|
+|delta |🏳️‍🌈| | | |
+|after |🏳️‍🌈|(😊)|n|n| 
 * This would mean that if the start of a widechar is overlapped, the end of the widechar becomes visible. 
 * This also would mean that if the previous widechar is replaced with normal char the clobbered wide char would come back. It that OK?
 * When rendering a wide char we need to make sure that the dirty rect is expanded by 2 to the right, even if it's not outside of clipping.
@@ -130,9 +136,9 @@ In this case a Wide char overwrites the Start of a wide char.
 
 |      |0|1|2|3|
 |------|-|-|-|-|
-|before|n|😊|n|n|
+|before|n|😊|(n)|n|
 |delta | |🏳️‍🌈| | |
-|after |n|🏳️‍🌈||n|n| 
+|after |n|🏳️‍🌈|(n)|n| 
 
 output=>n🏳️‍🌈n
 
@@ -143,7 +149,7 @@ In this case a Wide char overlaps the end cell of a wide char.
 
 |      |0|1|2|3|
 |------|-|-|-|-|
-|before|n|😊|n|n|
+|before|n|😊|(n)|n|
 |delta | | |🏳️‍🌈| |
 |after |n|😊|🏳️‍🌈|n| 
 
@@ -155,11 +161,11 @@ Question:
 Current:
 * We don't handle this scenario at all.
 
-Proposal: 
-Output should be n😊n (aka, start of w2 is skipped, so image is effective dropped until W1 is replaced with a narrow char. Not ideal, but?)
-* If we follow the rules we have so far, then we would write the symbol into the cell, and expand the dirtyrect to the left by 1 because it could be an overlap. This would cause the previous wide char to be rendered, skipping the 2nd wide char. I think this is OK.
-
-
-
-
-
+Proposal: Output should be: n😊n 
+aka, start of w2 is skipped, so image is effective dropped until W1 is replaced with a narrow char. Not ideal, but?
+|      |0|1|2|3|
+|------|-|-|-|-|
+|before|n|😊|(n)|n|
+|delta | | |🏳️‍🌈| |
+|after |n|😊|(🏳️‍🌈)|n| 
+* If we follow the rules we have so far, then we would write the symbol into the cell, and expand the dirtyrect to the left by 1 because it could be an overlap. This would cause the previous wide char to be rendered, skipping the 2nd wide char. 
