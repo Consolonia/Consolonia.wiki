@@ -14,12 +14,14 @@ For example:
 or 
 🏳️🌈=> 1f3f3,fe0f,1f308  => 🏳️‍🌈 
 
+> NOTE: When we have composite unicode sequences and the terminal doesn't support it we select the first character. That's because my belief is that when someone is authoring using one of these symbols they are expecting it to be a single symbol, not turn into multiple. So 👨👩👧👦  => 👨 and 🏳️🌈= > 🏳️ on systems that don't support Emoji.
+
+# Scenarios
 The primary issue behind both of these is **How do we represent a symbol which takes up 2 cells**?
-For simplicity sake, I'm going to call it WideChars versus NarrowChars.
+For simplicity sake, I'm going to call it wide chars versus narrow Chars.
 
 When we are doing the SupportsEmoji test at start up we are writing out a complex glyph and measuring to sniff out whether the terminal supports complex composite symbols.
 
-# Scenarios
 There are a bunch of scenarios which are hard to keep in your head, so I'm creating this document to track all of the scenarios.
 
 ## Notation notes
