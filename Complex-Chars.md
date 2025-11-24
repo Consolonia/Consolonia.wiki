@@ -23,6 +23,7 @@ When we are doing the SupportsEmoji test at start up we are writing out a comple
 The primary issue driving this complexity is 
 * **How do we represent a symbol which takes up 2 cells**? 
 * **how do we make terminal output consistent?**
+
 There are a bunch of scenarios which are hard to keep in your head, so I'm creating this document to track all of the scenarios.
 
 ## Notation notes
