@@ -98,6 +98,13 @@ You can specify multiple line styles to specify the linestyle for Left, Top, Rig
 
 # Drawing Bitmaps
 Consolonia implements the ability to draw bitmaps by mapping to quad pixel characters.  It works, but the resolution is by definition limited due to the limiations of the console itself.
+Add image support by referencing and using Skia:
+```xaml
+<PackageReference Include="Avalonia.Skia" Version="11.3.9" />
+```
+Then `UseSkia()` in app builder like this: https://github.com/Consolonia/Consolonia/blob/3c655cead2b7358bc80965cbaafbcf4aa6d8f0d5/src/Consolonia.Gallery/Program.cs#L34
+
+And add `Image` control to display an image:
 ```xaml
 <Image Source="avares://Consolonia/Assets/avalonia.png" />
 ```
