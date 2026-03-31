@@ -25,20 +25,15 @@ The quickest way to get started is to install the dotnet template and create a p
 ```
 dotnet new install Consolonia.Templates
 ```
-Make folder for your project:
-```
-md Demo
-cd Demo
-```
 
 Then you create a project using the template like this:
 ```
-dotnet new consolonia.app
+dotnet new consolonia.app -n Demo
 ```
 
 And you compile and run it like this:
 ```
-dotnet run
+dotnet run Demo.csproj
 ```
 
 Or you can also follow this [QuickStart from scratch](/jinek/Consolonia/wiki/QuickStart-from-scratch) tutorial to creating a Consolonia application by hand.
