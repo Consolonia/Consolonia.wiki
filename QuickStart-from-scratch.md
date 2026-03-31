@@ -3,13 +3,15 @@ A consolonia app is just an Avalonia app with different platform defined and dif
 
 Just like any avalonia app the main tasks to create an application is:
 * Define a program which loads the avalonia environment for the platform.
-* Define a View **MainView** 
+* Define a top level Window **MainWindow** 
 * Define an application which creates the view
 
 # 1. Create a new project
-Create a new console based application by running the following command:
+Create a new console based application HelloWorld by running the following commands:
 ```bash
-dotnet new console -n MyConsoloniaApp
+md HelloWorld
+cd HelloWorld
+dotnet new console 
 ```
 
 # 2. Add Consolonia to the project
@@ -45,20 +47,21 @@ namespace HelloWorld
 }
 ```
 
-# 4. Create a view
-The main view is the layout for your application
+# 4. Create a window
+The MainWindow.axaml is the layout for the main window of your application.
 ```xaml
-<UserControl xmlns="https://github.com/avaloniaui"
+<Window xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:console="https://github.com/jinek/consolonia"
-             x:Class="HelloWorld.MainView">
+             xmlns:console="https://github.com/consolonia"
+             x:Class="HelloWorld.MainWindow">
     <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
         <TextBlock Text="Welcome to Consolonia!" />
         <Button Content="_Exit" Click="OnExit" />
     </StackPanel>
-</UserControl>
+</Window>
 ```
-With code behind file `MainView.axaml.cs`
+
+With code behind file `MainWindow.axaml.cs`
 ```cs
 using Avalonia;
 using Avalonia.Controls;
@@ -67,9 +70,9 @@ using Avalonia.Interactivity;
 
 namespace HelloWorld
 {
-    public partial class MainView : UserControl
+    public partial class MainWindow : Window
     {
-        public MainView()
+        public MainWindow()
         {
             InitializeComponent();
         }
@@ -86,15 +89,15 @@ namespace HelloWorld
 # 5. Define the application
 The application is just like any normal application running for a platform. Consolonia as platform is ISingleViewApplicationLifetime, and so the app simply instantiates the view and binds it to the lifetime.
 
-Create HelloWorldApp.axaml file
+Create App.axaml file
 ```xaml
 <Application xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:console="https://github.com/jinek/consolonia"
+             xmlns:console="https://github.com/consolonia"
              x:Class="HelloWorld.App"
              RequestedThemeVariant="Default">
     <Application.Styles>
-        <console:MaterialTheme />
+        <console:ModernTheme />
     </Application.Styles>
 </Application>
 ```
@@ -116,9 +119,9 @@ public partial class App : Application
 
     public override void OnFrameworkInitializationCompleted()
     {
-        if (ApplicationLifetime is ISingleViewApplicationLifetime singleLifetime)
+        if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime lifetime)
         {
-            singleLifetime.MainView = new MainView();
+            lifetime.MainWindow = new MainWindow();
         }
 
         base.OnFrameworkInitializationCompleted();
