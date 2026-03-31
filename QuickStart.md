@@ -25,6 +25,12 @@ The quickest way to get started is to install the dotnet template and create a p
 ```
 dotnet new install Consolonia.Templates
 ```
+Make folder for your project:
+```
+md Demo
+cd Demo
+```
+
 Then you create a project using the template like this:
 ```
 dotnet new consolonia.app
