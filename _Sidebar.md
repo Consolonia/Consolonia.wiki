@@ -7,6 +7,7 @@
 * [Windows & Dialogs](/jinek/Consolonia/wiki/Windows-&-Dialogs)
 * [Avalonia Edit](/jinek/Consolonia/wiki/Avalonia-Edit)
 * [Themes](/jinek/Consolonia/wiki/Themes)
+* [Errors](/Consolonia/Consolonia/wiki/Errors)
 * [Unit Tests](/jinek/Consolonia/wiki/Unit-Testing)
 * [Platform Specific Code](/jinek/Consolonia/wiki/platform%20specific%20code)
 * [Multiple Platform Projects](/jinek/Consolonia/wiki/Multiple-Platforms)
